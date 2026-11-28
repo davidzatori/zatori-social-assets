@@ -136,7 +136,8 @@ Schlüsselwort. Nur dort erscheint Rot.
 Rotation wie beim Karussell (nach Anzahl der Einträge in `posts/reels-log.json`):
 1. „Kommentier AUTOMATION“ · 2. „Speichern für später“ · 3. „Folge @zatoriai“ · 4. „Schick das deinem Chef“.
 
-**Kennzeichnung:** „KI-generiert“ steht dauerhaft im Bild; der Publisher setzt `is_ai_generated`. Beides bleibt.
+**Kennzeichnung:** kein KI-Schriftzug im Bild (Gesamtkonzept 21.11.2026); der Publisher setzt `is_ai_generated`,
+Instagram zeigt „AI info“. Die Caption darf es erwähnen, muss aber nicht.
 
 **Caption:** wie beim Karussell (erster Satz = Hook, 3 bis 5 kurze Absätze, Quelle, CTA, max. 5 Hashtags,
 kein Siezen, keine Links). Ein Satz darf aufs Karussell verweisen („Die Langfassung steht als Karussell im Feed“).

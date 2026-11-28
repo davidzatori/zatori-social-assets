@@ -6,7 +6,8 @@ Erzeugt aus einer JSON-Spezifikation ein Hochformat-Video (1080x1920, H.264, AAC
 im ZATORI-Look nach der Video-Spezifikation: Grund #0B0B0C, Schrift #F4F3F0,
 Akzent #E10600 nur am Peak, Inter 500/700/800, negative Laufweite, Safe Zone
 (oben 260, unten 520, links 120, rechts 200), Maskenreveal, Staffelung,
-Korn 5,5 %, Vignette, Zähler linear.
+Korn 5,5 %, Vignette, Zähler linear. Kein KI-Schriftzug im Bild (Kennzeichnung über den
+Plattform-Schalter, Gesamtkonzept 21.11.2026).
 
 Aufruf:
     python3 tools/make_reel.py spec.json posts/reels/2026-11-28-ki-abo-friedhof [--audio DIR] [--fps 30]
@@ -179,7 +180,7 @@ html,body{margin:0;padding:0;background:#0B0B0C;}
 .bar{position:absolute;left:0;top:0;width:6px;background:#E10600;transform-origin:top;}
 </style></head><body><div id="stage">
 <div id="bg"></div>
-<div id="anch"><div id="kick"><div class="dash"></div><div class="tag">__KICKER__</div></div><div id="ai" class="tag faint" style="font-size:22px">KI-generiert · ZATORI AI</div></div>
+<div id="anch"><div id="kick"><div class="dash"></div><div class="tag">__KICKER__</div></div><div id="ai" class="tag faint" style="font-size:22px">ZATORI AI</div></div>
 <div id="scene"></div>
 <div id="src" class="tag faint" style="font-size:22px;letter-spacing:.06em;text-transform:none">__SOURCE__</div>
 <div id="prog"><div id="progf"></div></div>

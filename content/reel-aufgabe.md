@@ -40,7 +40,7 @@ Umgebung: Cloud-Umgebung „Standard“ plus Davids Mac über die Gerätebrücke
 8. Caption nach den Caption-Regeln schreiben, speichern als `/tmp/reel/caption.txt` und als `posts/reels/YYYY-MM-DD-<slug>/caption.txt`.
 
 9. Pushen (Video NICHT auf main):
-   `git add posts/reels/YYYY-MM-DD-<slug>/spec.json posts/reels/YYYY-MM-DD-<slug>/cover.jpg posts/reels/YYYY-MM-DD-<slug>/timeline.json posts/reels/YYYY-MM-DD-<slug>/caption.txt && git -c user.name="ZATORI Social Autopilot" -c user.email="noreply@zatoriai.com" commit -m "Reel YYYY-MM-DD: <Titel>" && git push origin main`
+   `git add content/tts.json posts/reels/YYYY-MM-DD-<slug>/spec.json posts/reels/YYYY-MM-DD-<slug>/cover.jpg posts/reels/YYYY-MM-DD-<slug>/timeline.json posts/reels/YYYY-MM-DD-<slug>/caption.txt && git -c user.name="ZATORI Social Autopilot" -c user.email="noreply@zatoriai.com" commit -m "Reel YYYY-MM-DD: <Titel>" && git push origin main`
    Dann das Video auf den festen Branch `reel-video` (wird per Force-Push ersetzt): `tools/reel_push.sh posts/reels/YYYY-MM-DD-<slug>` (gibt VIDEO_URL aus). Schlägt ein Push fehl: NICHT veröffentlichen, Fehler melden, Ende. Danach `sleep 20`.
 
 10. Probelauf-Regel erneut prüfen. Dann veröffentlichen:
