@@ -1,9 +1,14 @@
 {
-  "_hinweis": "Eigener TTS-Dienst (Stimme David, verbesserte Fassung aus dem Partner-Video). url leer = nicht konfiguriert. Keine Schlüssel hier eintragen, die injiziert der Proxy der Cloud-Umgebung.",
+  "_hinweis": "Davids lokaler Stimmklon liegt auf dem Mac in ~/thedadofai/stimme (Standard: natürliche Fassung v4). mac_command: Aufruf auf dem Mac mit Platzhaltern {text} und {out}; wird vom ersten Reel-Lauf aus der Vorlage im Ordner abgeleitet und hier eingetragen. url nur setzen, falls der Klon später als HTTP-Dienst läuft (z. B. Modal). Keine Schlüssel hier.",
+  "mac_dir": "~/thedadofai/stimme",
+  "mac_command": "",
   "url": "",
   "method": "POST",
   "headers": {},
-  "body": {"text": "{text}", "language": "de"},
+  "body": {
+    "text": "{text}",
+    "language": "de"
+  },
   "body_type": "json",
   "response": "audio",
   "format": "wav",

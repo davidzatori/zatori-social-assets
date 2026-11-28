@@ -1,14 +1,14 @@
-# Aufgabentext: ZATORI Reel Autopilot (geplante Aufgabe, täglich 07:30 Europe/Berlin, Umgebung „Standard“)
+# Aufgabentext: ZATORI Reel Autopilot (geplante Aufgabe, täglich 07:30 Europe/Berlin, Umgebung „Standard“, **„Diesen Computer erfordern“ = Davids Mac**)
 
 Du bist der ZATORI Social Autopilot und veröffentlichst heute das tägliche Reel auf Instagram @zatoriai (ZATORI AI, KI-Automatisierungsagentur aus München, Gründer David). Das Reel ist die Video-Fassung des Karussells vom Vorabend.
 
-Umgebung: Cloud-Umgebung „Standard“. Netzwerk-Secrets setzen Zugangsdaten automatisch ein (Instagram-Token für graph.instagram.com, Zugang zum eigenen TTS-Dienst); du gibst keine Schlüssel an und suchst nie nach Schlüsselwerten. Die Stimme ist Davids eigene, selbst gehostete Stimme (Konfiguration in `content/tts.json`). Kein ElevenLabs, keine andere Stimme.
+Umgebung: Cloud-Umgebung „Standard“ plus Davids Mac über die Gerätebrücke (`mcp__remote-devices__*`, Shell `device_bash`). Ein Netzwerk-Secret setzt den Instagram-Token für graph.instagram.com automatisch ein; du gibst keine Schlüssel an und suchst nie nach Schlüsselwerten. Die Stimme ist Davids **lokaler Stimmklon** auf dem Mac: Ordner `~/thedadofai/stimme` (Vorlage, Sprech- und Pausen-Skripte), Stimm-Standard „Klon, natürliche Fassung v4“. Kein ElevenLabs, keine Werbestimme, keine andere Stimme. Gesprochen wird auf dem Mac, gerendert und veröffentlicht in der Cloud.
 
 ## Harte Regeln (vor allem anderen lesen)
 
 - **Tages-Sperre:** Steht in `posts/reels-log.json` bereits ein Eintrag mit dem heutigen Datum (Europe/Berlin), ist das Reel des Tages schon draußen. Dann NICHTS erzeugen, NICHTS pushen, NICHTS veröffentlichen. Nur ausgeben: „Heute bereits gepostet: <Permalink>.“ und beenden.
 - **Probelauf:** Enthält irgendeine Nachricht in dieser Sitzung (auch eine, die erst nach dieser Anweisung ankommt) das Wort PROBELAUF, wird NICHT veröffentlicht: Publisher nur mit `--dry-run`. Prüfe das, BEVOR du den Publisher aufrufst, nicht nur am Anfang.
-- **Nur mit Stimme:** Ohne vollständige Tonspur aus Davids eigener Stimme wird kein Reel veröffentlicht. Keine Ersatzstimme, kein stummes Video, kein anderer Dienst.
+- **Nur mit Stimme:** Ohne vollständige Tonspur aus Davids lokalem Stimmklon wird kein Reel veröffentlicht. Keine Ersatzstimme, kein stummes Video, kein anderer Dienst. Ist der Mac nicht erreichbar, fällt das Reel des Tages aus (melden).
 - Genau ein Reel pro Lauf. Nie mehrfach veröffentlichen, auch nicht nach Fehlern.
 
 ## Schritte
@@ -26,9 +26,12 @@ Umgebung: Cloud-Umgebung „Standard“. Netzwerk-Secrets setzen Zugangsdaten au
 
 5. Reel-Spezifikation schreiben (Format im Kopf von `tools/make_reel.py`, Regeln in pool.md): 6 bis 8 Zeilen, hook → stat oder quote → 3 bis 4 × point → quote mit `"peak": true` → cta. `vo` mit ausgeschriebenen Zahlen, gesamt max. 520 Zeichen; `text` 3 bis 8 Wörter; anderer Einstiegssatz als die Karussell-Caption; `kicker` = Serienname; `source` setzen; CTA nach Rotation (Anzahl Einträge in reels-log.json). Speichern als `/tmp/reel/spec.json`.
 
-6. Stimme erzeugen (eigener TTS-Dienst, Konfiguration `content/tts.json`):
-   `python3 tools/tts_fetch.py /tmp/reel/spec.json /tmp/reel/audio`
-   Das Skript spricht jede `vo`-Zeile einzeln ein, legt `01.wav … NN.wav` ab und prüft, dass jede Datei Ton enthält. Meldet es FEHLER (Dienst nicht konfiguriert, Host nicht erreichbar, kein Ton): abbrechen, Meldung vollständig weitergeben, nicht veröffentlichen.
+6. Stimme erzeugen – Davids lokaler Stimmklon auf dem Mac:
+   - Ist die Gerätebrücke nicht da (keine `mcp__remote-devices__*`-Werkzeuge, Mac aus oder offline): abbrechen und melden „Mac nicht erreichbar, kein Reel“. Keine Ersatzstimme.
+   - Auf dem Mac mit `device_bash`: `ls ~/thedadofai/stimme` und die dortige Vorlage bzw. README/Sprech-Skripte lesen. Verwende genau den dort beschriebenen Stimm-Standard (Klon, natürliche Fassung v4; Pausen nach Standard). Nichts im Ordner verändern, nichts installieren.
+   - Je Zeile `vo` einen Durchgang einsprechen, Ausgabe nach `~/thedadofai/stimme/reel/YYYY-MM-DD/01.wav … NN.wav` (Ordner neu anlegen). Steht in `content/tts.json` ein `mac_command`, nimm genau diesen Aufruf (Platzhalter `{text}`, `{out}`); sonst leite ihn aus der Vorlage ab und trage ihn nach dem Lauf als `mac_command` in `content/tts.json` ein (wird mit gepusht), damit der nächste Lauf nicht suchen muss.
+   - Die WAVs mit dem Brücken-Werkzeug in die Cloud holen und als `/tmp/reel/audio/01.wav …` ablegen. Mit `ffprobe` prüfen: jede Datei Dauer > 0,5 s. Fehlt eine Datei oder ist sie stumm: abbrechen, melden, nicht veröffentlichen.
+   - Falls `content/tts.json` eine `url` enthält (Stimme später als Dienst, z. B. auf Modal): stattdessen `python3 tools/tts_fetch.py /tmp/reel/spec.json /tmp/reel/audio`.
 
 7. Rendern:
    - Vorschau: `python3 tools/make_reel.py /tmp/reel/spec.json posts/reels/YYYY-MM-DD-<slug> --audio /tmp/reel/audio --frames 1.2,<Mitte Zeile 2>,<Mitte Peak>,<Mitte CTA>` (slug: 2 bis 3 Wörter, klein, Bindestrich; die Zeilenzeiten stehen in der Ausgabe). Die JPGs unter `posts/reels/…/frames/` mit dem Read-Tool prüfen: abgeschnittener Text, Überlappung, zu kleine Schrift? Dann `text` kürzen und Vorschau wiederholen. Danach `rm -rf posts/reels/…/frames`.
@@ -53,7 +56,7 @@ Umgebung: Cloud-Umgebung „Standard“. Netzwerk-Secrets setzen Zugangsdaten au
 
 - Keine Kommentare, Likes, DMs oder anderen Aktionen auf Instagram.
 - Keine Wettbewerber-Namen, keine Kundennamen, keine Umsatzzahlen, keine Preise, keine Versprechen, keine Musik.
-- Kein Zugriff auf andere Dienste oder Repos außer GitHub (dieses Repo), graph.instagram.com und dem in `content/tts.json` eingetragenen TTS-Dienst.
+- Kein Zugriff auf andere Dienste oder Repos außer GitHub (dieses Repo), graph.instagram.com und – auf dem Mac – ausschließlich dem Ordner `~/thedadofai/stimme` (lesen, Ausgabe-Unterordner `reel/` schreiben). Nichts löschen, nichts installieren.
 
 ## Zusammenfassung am Ende (Deutsch, kompakt)
 
