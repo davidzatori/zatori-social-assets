@@ -18,7 +18,6 @@ Umgebung: Cloud-Umgebung „Standard“. Ein Netzwerk-Secret setzt den Instagram
    `git clone --depth 1 https://github.com/davidzatori/zatori-social-assets /home/claude/zatori-social-assets && cd /home/claude/zatori-social-assets`
    `python3 -c "from PIL import Image" 2>/dev/null || python3 -m pip install --break-system-packages -q --upgrade --ignore-installed pillow`
    `which ffmpeg node && node -e "require('playwright')"` – fehlt etwas: abbrechen und melden.
-   Alte Video-Branches aufräumen: `git ls-remote --heads origin 'reel-*'` → jeden Branch, der nicht das heutige Datum trägt, mit `git push origin --delete <branch>` löschen.
 
 2. Tages-Sperre prüfen: `TZ=Europe/Berlin date +%Y-%m-%d` mit den „date“-Feldern in `posts/reels-log.json` vergleichen (Datei kann fehlen oder `[]` sein). Treffer → Ende.
 
@@ -42,16 +41,16 @@ Umgebung: Cloud-Umgebung „Standard“. Ein Netzwerk-Secret setzt den Instagram
 
 9. Pushen (Video NICHT auf main):
    `git add posts/reels/YYYY-MM-DD-<slug>/spec.json posts/reels/YYYY-MM-DD-<slug>/cover.jpg posts/reels/YYYY-MM-DD-<slug>/timeline.json posts/reels/YYYY-MM-DD-<slug>/caption.txt && git -c user.name="ZATORI Social Autopilot" -c user.email="noreply@zatoriai.com" commit -m "Reel YYYY-MM-DD: <Titel>" && git push origin main`
-   Dann das Video auf den Branch: `tools/reel_push.sh posts/reels/YYYY-MM-DD-<slug>` (gibt BRANCH und VIDEO_URL aus). Schlägt ein Push fehl: NICHT veröffentlichen, Fehler melden, Ende. Danach `sleep 20`.
+   Dann das Video auf den festen Branch `reel-video` (wird per Force-Push ersetzt): `tools/reel_push.sh posts/reels/YYYY-MM-DD-<slug>` (gibt VIDEO_URL aus). Schlägt ein Push fehl: NICHT veröffentlichen, Fehler melden, Ende. Danach `sleep 20`.
 
 10. Probelauf-Regel erneut prüfen. Dann veröffentlichen:
-    `python3 tools/publish_reel.py posts/reels/YYYY-MM-DD-<slug> /tmp/reel/caption.txt --branch reel-YYYY-MM-DD-<slug>` (bei PROBELAUF zusätzlich `--dry-run`).
+    `python3 tools/publish_reel.py posts/reels/YYYY-MM-DD-<slug> /tmp/reel/caption.txt --branch reel-video` (bei PROBELAUF zusätzlich `--dry-run`).
     Der Container braucht oft 1 bis 5 Minuten. Bei Fehlermeldung des Skripts: nicht erneut versuchen, Fehler vollständig melden.
 
 11. Bei Erfolg ohne dry-run hat das Skript `posts/reels-log.json` aktualisiert:
     `git add posts/reels-log.json && git -c user.name="ZATORI Social Autopilot" -c user.email="noreply@zatoriai.com" commit -m "Reel-Log: YYYY-MM-DD" && git push origin main`
-    Danach den Video-Branch löschen: `git push origin --delete reel-YYYY-MM-DD-<slug>`.
-    Bei PROBELAUF: Branch stehen lassen (wird beim nächsten Lauf gelöscht) und das Video `posts/reels/…/reel.mp4` mit SendUserFile an David senden.
+    Branches werden nicht gelöscht (der Proxy erlaubt das nicht); `reel-video` wird beim nächsten Lauf überschrieben.
+    Bei PROBELAUF: das Video `posts/reels/…/reel.mp4` mit SendUserFile an David senden.
 
 ## Grenzen
 
@@ -64,4 +63,4 @@ Umgebung: Cloud-Umgebung „Standard“. Ein Netzwerk-Secret setzt den Instagram
 - Datum, Serie, Thema (und welches Karussell die Quelle war)
 - Zeilen des Reels (vo-Text in Reihenfolge), Gesamtlänge in Sekunden
 - Caption vollständig
-- Ergebnis: veröffentlicht (Permalink) / Probelauf (Container-Status, Branch) / Tages-Sperre / Fehler mit Ursache
+- Ergebnis: veröffentlicht (Permalink) / Probelauf (Container-Status) / Tages-Sperre / Fehler mit Ursache

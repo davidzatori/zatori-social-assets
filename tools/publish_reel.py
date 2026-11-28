@@ -14,7 +14,7 @@ Aufruf:
     python3 tools/publish_reel.py posts/reels/2026-11-28-ki-abo-friedhof caption.txt --dry-run
 
 --dry-run legt den Container an und wartet auf FINISHED, veröffentlicht aber nicht.
---branch <name>: Video und Cover liegen auf diesem Branch (siehe tools/reel_push.sh), sonst auf main.
+--branch reel-video: Video und Cover liegen auf dem Branch aus tools/reel_push.sh (Standard: main).
 Schreibt bei Erfolg einen Eintrag in posts/reels-log.json (Datum, Ordner, Media-ID, Permalink).
 """
 import json

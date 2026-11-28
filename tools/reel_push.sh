@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Legt das Reel-Video auf einen eigenen Orphan-Branch (ohne Historie), damit main klein bleibt.
+# Legt das Reel-Video auf den festen Branch `reel-video` (Orphan, ohne Historie, wird täglich
+# per Force-Push ersetzt). So bleibt main klein, und alte Videos werden unerreichbar.
 # Aufruf: tools/reel_push.sh posts/reels/2026-11-28-ki-abo-friedhof
-# Branch: reel-<ordnername>. Nach dem Posten löschen: git push origin --delete reel-<ordnername>
 set -euo pipefail
 FOLDER="${1%/}"
 NAME="$(basename "$FOLDER")"
-BRANCH="reel-$NAME"
+BRANCH="reel-video"
 [ -f "$FOLDER/reel.mp4" ] || { echo "FEHLER: $FOLDER/reel.mp4 fehlt"; exit 1; }
 TMP="$(mktemp -d)"
 git worktree add --detach "$TMP" HEAD >/dev/null 2>&1
