@@ -250,7 +250,7 @@ window.seek=function(t){
  document.getElementById('progf').style.width=(820*t/TOTAL)+'px';
  let i=TL.findIndex(s=>t<s.end);if(i<0)i=TL.length-1;const seg=TL[i];const L=SPEC.lines[i];
  if(built!==i)build(i);
- const src=document.getElementById('src');src.style.opacity=(i>=1&&SPEC.source)?clamp((t-TL[1].start)/.4,0,1)*0.9:0;
+ const src=document.getElementById('src');const si=(SPEC.lines[0]&&SPEC.lines[0].kind==='hook')?1:0;src.style.opacity=(i>=si&&SPEC.source&&TL[si])?clamp((t-TL[si].start-0.6)/.4,0,1)*0.9:0;
  const loc=t-seg.start,rem=seg.end-t;
  const exitD=.27;const q=(i<TL.length-1)?1-EXIT(clamp(rem/exitD,0,1)):0; // 0 → 1 beim Austritt
  scene.style.opacity=1-q;scene.style.transform=`translateY(${-28*q}px)`;
