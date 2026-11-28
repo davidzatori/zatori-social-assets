@@ -113,15 +113,20 @@ Dream Outcome: "Wir sind denen voraus."
 
 ## Reel-Regeln (tägliches Reel, 07:30 Uhr)
 
-Das Reel am Morgen ist die Video-Fassung des Karussells vom Vorabend: gleiche Serie, gleiche Fakten,
-**anderer Einstiegssatz** (aus der Hook-Bank oder neu, gleiche Schärfe). Quelle ist `spec.json` im
-letzten Post-Ordner aus `posts/log.json`.
+**Aufbau:** Das Reel beginnt mit einem **von David gedrehten Hook-Clip** (rund 5 s, aus `~/thedadofai/hooks`, Vorrat und
+Status in `content/hooks.json`). Danach die Datenstrecke mit Davids Klonstimme: stat oder quote → 3 bis 4 × point →
+quote (Peak) → cta, insgesamt 5 bis 7 Zeilen. Das Thema kommt **aus dem Hook**, nicht aus dem Karussell. Die Zeilen
+führen den Hook-Satz fort, belegen ihn mit Zahlen aus der Faktentabelle (oder ohne Zahl, wenn keine belegte da ist)
+und enden mit genau einer Aufforderung.
 
-**Aufbau (6 bis 8 Zeilen):** hook → stat oder quote → 3 bis 4 × point → quote (Peak) → cta.
+**Hook-Vorrat leer:** Dann kein Reel, sondern Recherche: die neuesten, viralsten KI-Themen der letzten 7 Tage (Websuche,
+nur mit Quelle und Datum), daraus eine **Drehliste** mit 12 Hook-Sätzen (Aussage, nie Frage, höchstens 12 Wörter,
+Muster aus der Hook-Bibliothek, je ein Satz Begründung und Quelle, † wo Davids Freigabe nötig ist). Ablage
+`content/drehliste-JJJJ-MM-TT.md`, an David senden. Gedreht wird am nächsten Drehtag; danach läuft das Reel wieder.
 
 **Je Zeile zwei Texte:**
 - `vo` (gesprochen): ganze, kurze Sätze. **Alle Zahlen ausgeschrieben** („sechsunddreißig Prozent“, nicht „36 %“).
-  Gesamt höchstens 520 Zeichen, Ziel 30 bis 45 Sekunden.
+  Gesamt höchstens 450 Zeichen (der Hook-Clip kommt dazu), Ziel 30 bis 45 Sekunden insgesamt.
 - `text` (Einblendung): verdichtet, 3 bis 8 Wörter. Die Stimme sagt den Satz, die Schrift zeigt den Kern.
   Ziffern hier erlaubt. Für die Stat-Zeile zusätzlich `value` (z. B. „+108 %“).
 
@@ -139,7 +144,15 @@ Rotation wie beim Karussell (nach Anzahl der Einträge in `posts/reels-log.json`
 **Kennzeichnung:** kein KI-Schriftzug im Bild (Gesamtkonzept 21.11.2026); der Publisher setzt `is_ai_generated`,
 Instagram zeigt „AI info“. Die Caption darf es erwähnen, muss aber nicht.
 
-**Caption:** wie beim Karussell (erster Satz = Hook, 3 bis 5 kurze Absätze, Quelle, CTA, max. 5 Hashtags,
-kein Siezen, keine Links). Ein Satz darf aufs Karussell verweisen („Die Langfassung steht als Karussell im Feed“).
+**Caption (Davids Vorgabe vom 28.11.2026):** Die Beschreibung klingt **tiefenpsychologisch** und bewegt den Zuschauer
+dazu, Kunde oder Partner zu werden – im **lockeren, lässigen, aufweckenden, leicht spirituellen Ton**. Du-Form.
+Aufbau: erster Satz = der Hook-Satz oder eine Zuspitzung davon; dann 3 bis 5 kurze Absätze, die beim Zuschauer
+ansetzen (was er sich einredet, was er aufschiebt, was er eigentlich will), ein Satz Wahrheit mit Zahl und Quelle,
+dann die Einladung: Kunde (Stichwort AUTOMATION oder Link in Bio) oder Partner („PARTNER“ kommentieren, Link in Bio).
+Max. 5 Hashtags, keine Links, kein Siezen.
+Grenzen bleiben: keine Verdienstversprechen oder Einkommensbeispiele für Partner (höchstens „Zuverdienst, der
+mitwächst“), keine erfundene Knappheit, keine Heilsversprechen, keine Angst-Mache, keine Diagnosen; „spirituell“ heißt
+Haltung und Bilder (Aufwachen, Klarheit, Verantwortung übernehmen), nicht Esoterik-Behauptungen. Jede Zahl mit Quelle.
 
-**Was nie ins Reel darf:** dasselbe wie beim Karussell, zusätzlich keine Musik (Lizenz), keine Bilder von Personen.
+**Was nie ins Reel darf:** dasselbe wie beim Karussell, zusätzlich keine Musik (Lizenz), keine Bilder von Personen
+außer David selbst im Hook-Clip.

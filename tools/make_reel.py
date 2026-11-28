@@ -31,6 +31,9 @@ Spec-Format (JSON):
 - Audio: im Ordner --audio liegen 01.mp3, 02.mp3 … je Zeile (gleiche Reihenfolge). Fehlt eine
   Datei, wird die Dauer aus der Textlänge geschätzt und die Spur dort still gelassen.
 - "peak": true auf genau einer Zeile; nur dort erscheint die Akzentfarbe.
+- "hook_clip": {"file": "/pfad/h07.mov", "from": 0.0, "to": 4.8} (optional): gefilmter Hook von David, läuft
+  VOR der Datenstrecke (max. 8 s), wird auf 1080x1920/30 fps normiert und auf -14 LUFS gebracht; das Cover
+  kommt dann aus dem Clip. Die erste "hook"-Zeile der Spec entfällt in dem Fall (Davids Satz ist der Hook).
 - Ausgabe: reel.mp4, cover.jpg, spec.json, timeline.json im Zielordner.
 """
 import json
@@ -135,6 +138,36 @@ def assemble_audio(wavs, timeline, total, work, out_path):
             mixed = norm
     shutil.copy(mixed, out_path)
     return out_path
+
+
+def attach_hook(hook, motion_mp4, out_mp4, work):
+    """Gefilmten Hook-Clip normieren (1080x1920, 30 fps, -14 LUFS) und vor die Datenstrecke schneiden."""
+    src = os.path.expanduser(hook["file"])
+    if not os.path.exists(src):
+        raise SystemExit(f"Hook-Clip fehlt: {src}")
+    a, b = float(hook.get("from", 0.0)), hook.get("to")
+    dur = (float(b) - a) if b is not None else min(8.0, probe_duration(src) - a)
+    if not 1.0 <= dur <= 8.0:
+        raise SystemExit(f"Hook-Clip-Dauer {dur:.1f} s ungültig (1 bis 8 s)")
+    norm = os.path.join(work, "hook.mp4")
+    vf = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p"
+    # Ton zweistufig normalisieren: messen, dann anwenden
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(a), "-t", str(dur), "-i", src, "-vn",
+                        "-af", "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    m = re.search(r"\{[^{}]*\}\s*$", r.stderr.strip())
+    af = "loudnorm=I=-14:TP=-1:LRA=11"
+    if m:
+        st = json.loads(m.group(0))
+        af += (f":measured_I={st['input_i']}:measured_TP={st['input_tp']}:measured_LRA={st['input_lra']}"
+               f":measured_thresh={st['input_thresh']}:offset={st['target_offset']}:linear=true")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(dur), "-i", src, "-vf", vf, "-af", af + ",aresample=48000",
+         "-ac", "1", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", norm])
+    # Datenstrecke hat Mono-AAC 48 kHz; beide per concat-Filter zusammenfügen (harter Schnitt, kein Fade)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", norm, "-i", motion_mp4, "-filter_complex",
+         "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-crf", "22", "-maxrate", "5M", "-bufsize", "10M", "-preset", "medium", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out_mp4])
+    return norm, dur
 
 
 def noise_png(path, size=540):
@@ -251,6 +284,10 @@ def main():
     with open(spec_path, "r", encoding="utf-8") as fh:
         spec = json.load(fh)
     lines = spec.get("lines", [])
+    hook = spec.get("hook_clip")
+    if hook and lines and lines[0].get("kind") == "hook":
+        lines = lines[1:]
+        spec["lines"] = lines
     if not 4 <= len(lines) <= 10:
         raise SystemExit(f"{len(lines)} Zeilen, erlaubt sind 4 bis 10")
     peaks = [l for l in lines if l.get("peak")]
@@ -301,11 +338,18 @@ def main():
         if r.returncode != 0:
             raise SystemExit("Frame-Capture fehlgeschlagen:\n" + r.stderr[-3000:])
         final = os.path.join(out_dir, "reel.mp4")
+        motion = os.path.join(work, "motion.mp4") if hook else final
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", video_only, "-i", audio_path, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-             "-ar", "48000", "-shortest", "-movflags", "+faststart", final])
+             "-ar", "48000", "-shortest", "-movflags", "+faststart", motion])
+        hook_seconds = 0.0
+        if hook:
+            norm, hook_seconds = attach_hook(hook, motion, final, work)
+            # Cover: Davids Gesicht aus dem Hook-Clip (bei 40 % der Clipdauer)
+            run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(hook_seconds * 0.4), "-i", norm, "-frames:v", "1", "-q:v", "2", cover])
+            total = round(total + hook_seconds, 3)
         shutil.copy(spec_path, os.path.join(out_dir, "spec.json"))
         with open(os.path.join(out_dir, "timeline.json"), "w", encoding="utf-8") as fh:
-            json.dump({"fps": fps, "total": total, "voiced": sum(1 for w in wavs if w), "lines": timeline}, fh, indent=2)
+            json.dump({"fps": fps, "total": total, "hook_seconds": hook_seconds, "voiced": sum(1 for w in wavs if w), "lines": timeline}, fh, indent=2)
         print(f"{final}  ({total:.1f} s, {len(lines)} Zeilen, Stimme bei {sum(1 for w in wavs if w)}/{len(lines)} Zeilen)")
         print(cover)
     finally:

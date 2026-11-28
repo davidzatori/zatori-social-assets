@@ -1,0 +1,605 @@
+{
+  "_hinweis": "Hook-Bibliothek aus dem Social-Media-Gesamtkonzept (21.11.2026): 60 Hooks als Aussage. 'clip' = Datei des gedrehten Hooks in ~/thedadofai/hooks (hNN), 'status': frei | verbaut | kein_clip. Der Reel-Lauf trägt clip/status/verwendet_am nach; 'freigabe_noetig' = Davids Freigabe vor Nutzung (Recht, Datenschutz, Verdienst, Vergleich mit Namen).",
+  "hooks": [
+    {
+      "nr": 1,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Schmerz konkret",
+      "freigabe_noetig": false,
+      "hook": "Montag, 8:12 Uhr. Dein Posteingang hat schon gewonnen.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 2,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Schmerz konkret",
+      "freigabe_noetig": false,
+      "hook": "Du zahlst für [Zahl] Programme. Du öffnest drei.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 3,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Schmerz konkret",
+      "freigabe_noetig": false,
+      "hook": "Dein Meeting ist vorbei. Das Protokoll schreibt wieder keiner.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 4,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Konkrete Zahl",
+      "freigabe_noetig": false,
+      "hook": "[Zahl] Mails am Tag. Davon brauchen dich vier.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 5,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Konkrete Zahl",
+      "freigabe_noetig": false,
+      "hook": "Ein Büro mit 5 Leuten verliert [Zahl] Stunden pro Woche an Sucherei. Rechenbeispiel.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 6,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Konkrete Zahl",
+      "freigabe_noetig": false,
+      "hook": "Ich hab meine eigenen Abos gezählt. Das Ergebnis war peinlich.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 7,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "Du hast kein Zeitproblem. Du hast ein Werkzeugproblem.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 8,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "Noch ein Tool löst gar nichts. Eins weniger schon.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 9,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "Dein Team nutzt längst KI. Nur nicht deine.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 10,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "„Dafür haben wir keine Zeit“ ist die teuerste Ausrede im Büro.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 11,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Ergebnis zuerst",
+      "freigabe_noetig": false,
+      "hook": "Das ist ein fertiges Protokoll. Ich hab nichts getippt.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 12,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Ergebnis zuerst",
+      "freigabe_noetig": false,
+      "hook": "So sieht ein Montag aus, an dem die Aufgaben sich selbst verteilen.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 13,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Ergebnis zuerst",
+      "freigabe_noetig": false,
+      "hook": "Angebot raus in vier Minuten. Hier ist jeder Schritt.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 14,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Ranking",
+      "freigabe_noetig": false,
+      "hook": "Drei Dinge, die KI dir morgen abnimmt. Platz eins kennt fast keiner.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 15,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Ranking",
+      "freigabe_noetig": false,
+      "hook": "Die fünf teuersten Gewohnheiten im Büro. Nummer zwei machst du gerade.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 16,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Relatable",
+      "freigabe_noetig": false,
+      "hook": "Du suchst die Datei. Dein Kollege sucht sie auch. Seit gestern.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 17,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Relatable",
+      "freigabe_noetig": false,
+      "hook": "Jeder kennt den einen Ordner, den niemand anfassen will.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 18,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Versprechen",
+      "freigabe_noetig": false,
+      "hook": "In 60 Sekunden vom vollen Posteingang zum sortierten Montag.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 19,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Vergleich",
+      "freigabe_noetig": true,
+      "hook": "Ich hab nachgerechnet, was [Programm] für 10 Leute kostet. Listenpreis, Stand [Datum].",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 20,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Vertrauen",
+      "freigabe_noetig": true,
+      "hook": "Deine Daten bleiben in der EU. So ist es gebaut.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 21,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Build in Public",
+      "freigabe_noetig": false,
+      "hook": "Ich bau eine ganze Software. Allein.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 22,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Build in Public",
+      "freigabe_noetig": false,
+      "hook": "Heute Nacht hat die KI [Zahl] Änderungen gebaut. Ich hab geschlafen.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 23,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Fehler zeigen",
+      "freigabe_noetig": false,
+      "hook": "Das hat die KI diese Woche falsch gemacht. Und ich hab es zu spät gemerkt.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 24,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Fehler zeigen",
+      "freigabe_noetig": false,
+      "hook": "Meine erste Automatisierung hab ich wieder abgeschaltet.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 25,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "Du brauchst kein Team von zwanzig Leuten. Du brauchst einen Plan.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 26,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Status",
+      "freigabe_noetig": false,
+      "hook": "500 Gründerplätze. Danach ist die Zahl weg.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 27,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Countdown",
+      "freigabe_noetig": false,
+      "hook": "Noch [Tage] Tage. Dann geht die Tür auf.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 28,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Beweis",
+      "freigabe_noetig": false,
+      "hook": "[Zahl] Büros stehen auf der Liste. Stand heute, [Datum].",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 29,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Tester",
+      "freigabe_noetig": false,
+      "hook": "Der erste Tester hat mir geschrieben. Das war nicht nett. Aber richtig.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 30,
+      "gruppe": "AI Manager (@thedadofai)",
+      "muster": "Advent",
+      "freigabe_noetig": false,
+      "hook": "Türchen [Nr.]: Das hier kostet dein Büro jeden Tag Geld.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 31,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Ranking",
+      "freigabe_noetig": true,
+      "hook": "Drei Wege, mit KI etwas dazuzuverdienen. Platz eins kennt fast niemand.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 32,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": true,
+      "hook": "Hör auf, KI-Kurse zu kaufen. Empfiehl lieber, was du selbst nutzt.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 33,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": true,
+      "hook": "Ich bin kein Guru. Ich hab eine Software.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 34,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Rechenbeispiel",
+      "freigabe_noetig": true,
+      "hook": "20 Firmen, die du kennst. Rechnen wir das einmal durch. Rechenbeispiel.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 35,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Rechenbeispiel",
+      "freigabe_noetig": true,
+      "hook": "Ein Kunde, der bleibt, zahlt dich jeden Monat. Rechenbeispiel.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 36,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Status",
+      "freigabe_noetig": true,
+      "hook": "50 Gründerpartner. Ich suche sie selbst aus.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 37,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Relatable",
+      "freigabe_noetig": true,
+      "hook": "Du empfiehlst ständig Dinge. Bezahlt hat dich dafür noch keiner.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 38,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Klarheit",
+      "freigabe_noetig": true,
+      "hook": "Partner werden kostet nichts. Kein Paket, kein Pflicht-Abo.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 39,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Erwartung",
+      "freigabe_noetig": true,
+      "hook": "Das ist ein Zuverdienst, der mitwächst. Kein Lottoschein.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 40,
+      "gruppe": "ZATORI NATION (@thedadofai, samstags, alle †)",
+      "muster": "Einladung",
+      "freigabe_noetig": true,
+      "hook": "Ich baue Deutschlands größte KI-Community. Die ersten Plätze vergebe ich persönlich.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 41,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Schmerz konkret",
+      "freigabe_noetig": false,
+      "hook": "Die Schadenmeldung kommt um 17:58. Der Feierabend ist um 18:00.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 42,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Schmerz konkret",
+      "freigabe_noetig": false,
+      "hook": "Jahresendgeschäft. 9 Uhr. Posteingang voll.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 43,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Konkrete Zahl",
+      "freigabe_noetig": false,
+      "hook": "Nur einer von zwanzig Maklern hat KI wirklich im Ablauf. Umfrage Österreich 2026 (Q36).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 44,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Konkrete Zahl",
+      "freigabe_noetig": false,
+      "hook": "Der größte Hebel für KI im Maklerbüro liegt im Innendienst (Q36).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 45,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "Die meisten Maklerbüros nutzen KI falsch. Nämlich nur für Texte (Q36).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 46,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": false,
+      "hook": "KI ersetzt keinen Maklerbetreuer. Aber deinen Montagvormittag (Q26).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 47,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Ergebnis zuerst",
+      "freigabe_noetig": false,
+      "hook": "Dieser Posteingang hat sich selbst sortiert. So ging das.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 48,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Test",
+      "freigabe_noetig": false,
+      "hook": "Drei Wege, eine Schadenmail zu beantworten. Zeit gestoppt.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 49,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Wortgenau",
+      "freigabe_noetig": true,
+      "hook": "Der Kunde fragt, ob Sie KI mit seinen Daten nutzen. Das ist die klare Antwort.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 50,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Regulatorik",
+      "freigabe_noetig": true,
+      "hook": "Kundenmails gehören nicht ungeprüft in ChatGPT.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 51,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Regulatorik",
+      "freigabe_noetig": true,
+      "hook": "Die KI im Maklerbüro kontrolliert die Bundesnetzagentur (Q41).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 52,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Liste",
+      "freigabe_noetig": false,
+      "hook": "Sieben Dinge, die nie in ein KI-Tool gehören.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 53,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "Liste",
+      "freigabe_noetig": true,
+      "hook": "Sechs Fragen vor dem Chatbot auf Ihrer Website. Laut AfW (Q25).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 54,
+      "gruppe": "Makler-Projekte (@zatoriai)",
+      "muster": "News",
+      "freigabe_noetig": false,
+      "hook": "blau direkt öffnet sich für KI-Agenten. Das heißt das für Ihr Büro (Q15).",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 55,
+      "gruppe": "Finanzberater (LinkedIn, Anrede Sie, alle †)",
+      "muster": "Schmerz konkret",
+      "freigabe_noetig": true,
+      "hook": "Ihr letzter Beitrag ist vom Frühjahr. Ihre Kunden haben das gesehen.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 56,
+      "gruppe": "Finanzberater (LinkedIn, Anrede Sie, alle †)",
+      "muster": "Gegen-These",
+      "freigabe_noetig": true,
+      "hook": "Sie brauchen keine Agentur. Sie brauchen zehn Minuten in der Woche.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 57,
+      "gruppe": "Finanzberater (LinkedIn, Anrede Sie, alle †)",
+      "muster": "Rechenbeispiel",
+      "freigabe_noetig": true,
+      "hook": "Ein neuer Kunde im Quartal über LinkedIn. Rechnen wir das durch. Rechenbeispiel.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 58,
+      "gruppe": "Finanzberater (LinkedIn, Anrede Sie, alle †)",
+      "muster": "Einwand",
+      "freigabe_noetig": true,
+      "hook": "„Ich darf das gar nicht posten“ stimmt nicht. Sie dürfen nur nicht alles. Einordnung, keine Rechtsberatung.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 59,
+      "gruppe": "Finanzberater (LinkedIn, Anrede Sie, alle †)",
+      "muster": "Ergebnis zuerst",
+      "freigabe_noetig": true,
+      "hook": "Dieses Video spricht mit der Stimme des Beraters. Er hat es per Klick freigegeben.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    },
+    {
+      "nr": 60,
+      "gruppe": "Finanzberater (LinkedIn, Anrede Sie, alle †)",
+      "muster": "Relatable",
+      "freigabe_noetig": true,
+      "hook": "Schweigen ist auch eine Botschaft. Nur keine gute.",
+      "clip": null,
+      "status": "unbekannt",
+      "verwendet_am": null
+    }
+  ]
+}
