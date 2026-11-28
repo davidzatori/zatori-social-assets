@@ -30,7 +30,7 @@ Umgebung: Cloud-Umgebung „Standard“ plus Davids Mac über die Gerätebrücke
    - Nach dem Lauf: `status: "verwendet"`, `verwendet_am` setzen (nicht bei PROBELAUF).
    - **4b. Kein freier Hook:** kein Reel heute. Stattdessen Websuche: die neuesten, viralsten KI-Themen der letzten 7 Tage (deutsch und englisch, nur Funde mit Quelle und Datum, Trend-Logs der letzten 14 Tage im Projekt nicht wiederholen). Schreibe `content/drehliste-JJJJ-MM-TT.md`: 12 Hook-Sätze als Aussage (höchstens 12 Wörter, Muster aus der Bibliothek, Produktbezug AI Manager / NATION / Makler), je ein Satz Begründung, Quelle mit Datum, † bei Freigabepflicht, dazu Drehhinweise (gleicher Look wie h21–h25, drei Durchgänge). Pushen, mit SendUserFile an David senden, in der Zusammenfassung „Kein Hook im Vorrat – Drehliste geliefert“ ausgeben. Ende.
 
-5. Reel-Spezifikation schreiben (Format im Kopf von `tools/make_reel.py`, Regeln in pool.md): `hook_clip` = der gewählte Clip (Pfad in der Cloud nach Schritt 6, `from`/`to` so, dass nur der beste Durchgang des Satzes drin ist, 3 bis 8 s); dann 5 bis 7 Zeilen stat oder quote → 3 bis 4 × point → quote mit `"peak": true` → cta, die den Hook-Satz fortführen. `vo` mit ausgeschriebenen Zahlen, gesamt max. 450 Zeichen; `text` 3 bis 8 Wörter; `kicker` = Serienname oder Produkt; `source` setzen; CTA nach Rotation. Speichern als `/tmp/reel/spec.json`.
+5. Reel-Spezifikation schreiben (Format im Kopf von `tools/make_reel.py`, Beispiel `content/reel-beispiel.json`, Regeln in pool.md): `hook_clip` = der gewählte Clip (Pfad in der Cloud nach Schritt 6, `from`/`to` so, dass nur der beste Durchgang des Satzes drin ist, 3 bis 8 s); dann 5 bis 7 Zeilen stat oder quote → 3 bis 4 × point → quote mit `"peak": true` → cta, die den Hook-Satz fortführen. `vo` mit ausgeschriebenen Zahlen, gesamt max. 450 Zeichen; `text` 3 bis 8 Wörter; `kicker` = Serienname oder Produkt; `source` setzen; CTA nach Rotation. Speichern als `/tmp/reel/spec.json`.
 
 6. Hook-Clip und Stimme vom Mac:
    - Hook-Clip mit dem Brücken-Werkzeug in die Cloud holen (`/tmp/reel/hook/<datei>`). Mit `ffprobe` Dauer und Ton prüfen; den passenden Ausschnitt (`from`/`to`) bestimmen, bei mehreren Durchgängen den saubersten.
@@ -49,10 +49,10 @@ Umgebung: Cloud-Umgebung „Standard“ plus Davids Mac über die Gerätebrücke
    Dann das Video auf den festen Branch `reel-video` (wird per Force-Push ersetzt): `tools/reel_push.sh posts/reels/YYYY-MM-DD-<slug>` (gibt VIDEO_URL aus). Schlägt ein Push fehl: NICHT veröffentlichen, Fehler melden, Ende. Danach `sleep 20`.
 
 10. Probelauf-Regel erneut prüfen. Dann veröffentlichen:
-    `python3 tools/publish_reel.py posts/reels/YYYY-MM-DD-<slug> /tmp/reel/caption.txt --branch reel-video` (bei PROBELAUF zusätzlich `--dry-run`).
+    `python3 tools/publish_reel.py posts/reels/YYYY-MM-DD-<slug> /tmp/reel/caption.txt --branch reel-video --hook <hNN>` (bei PROBELAUF zusätzlich `--dry-run`).
     Der Container braucht oft 1 bis 5 Minuten. Bei Fehlermeldung des Skripts: nicht erneut versuchen, Fehler vollständig melden.
 
-11. Bei Erfolg ohne dry-run hat das Skript `posts/reels-log.json` aktualisiert; ergänze im neuen Eintrag `"hook": "<hNN>"`:
+11. Bei Erfolg ohne dry-run hat das Skript `posts/reels-log.json` aktualisiert (inkl. `hook`):
     `git add posts/reels-log.json && git -c user.name="ZATORI Social Autopilot" -c user.email="noreply@zatoriai.com" commit -m "Reel-Log: YYYY-MM-DD" && git push origin main`
     Branches werden nicht gelöscht (der Proxy erlaubt das nicht); `reel-video` wird beim nächsten Lauf überschrieben.
     Bei PROBELAUF: `hooks.json` nicht auf „verwendet“ setzen (Hook bleibt frei) und das Video `posts/reels/…/reel.mp4` mit SendUserFile an David senden.

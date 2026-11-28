@@ -1,0 +1,60 @@
+{
+  "kicker": "ABO-FRIEDHOF",
+  "hook_clip": {
+    "file": "/tmp/reel/hook/h03.mov",
+    "from": 0.0,
+    "to": 4.8
+  },
+  "lines": [
+    {
+      "kind": "hook",
+      "vo": "(entfällt, Hook-Clip)",
+      "text": "36 Prozent"
+    },
+    {
+      "kind": "stat",
+      "vo": "Sechsunddreißig Prozent aller Software-Lizenzen in Unternehmen werden nie benutzt. Nie.",
+      "value": "36 %",
+      "text": "der Lizenzen nutzt niemand"
+    },
+    {
+      "kind": "point",
+      "n": 1,
+      "vo": "Jemand hat sie gekauft. Jemand ist gegangen. Niemand hat gekündigt.",
+      "text": "Gekauft. Gegangen. Nie gekündigt."
+    },
+    {
+      "kind": "point",
+      "n": 2,
+      "vo": "Im Median zahlt ein Unternehmen siebenhundertfünfundvierzig Euro pro Mitarbeiter und Monat für Software.",
+      "text": "745 € pro Kopf und Monat",
+      "sub": "Median, nicht Ausreißer"
+    },
+    {
+      "kind": "point",
+      "n": 3,
+      "vo": "Rechne es nach: Zähl die Lizenzen, zähl die Leute. Die Differenz ist dein Geld.",
+      "text": "Lizenzen zählen. Leute zählen.",
+      "sub": "Die Differenz ist dein Geld"
+    },
+    {
+      "kind": "quote",
+      "vo": "Software kündigt sich nicht von selbst.",
+      "text": "Software kündigt sich nicht von selbst.",
+      "peak": true,
+      "accent": "selbst."
+    },
+    {
+      "kind": "cta",
+      "vo": "Kommentier Automation, und ich schick dir, wie wir das für Makler lösen.",
+      "text": "Kommentier AUTOMATION",
+      "sub": "und ich schick dir, wie wir das lösen"
+    }
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026",
+  "audio": {
+    "tempo": 1.14,
+    "gap": 0.3
+  },
+  "_hinweis": "Beispiel-Spec für das erste Reel (Hook h03 = Folge 3 „36 Prozent“). vo der hook-Zeile entfällt, weil der Clip der Hook ist. Zahlen nur aus der Faktentabelle in pool.md."
+}

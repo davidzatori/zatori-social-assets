@@ -15,6 +15,7 @@ Aufruf:
 
 --dry-run legt den Container an und wartet auf FINISHED, veröffentlicht aber nicht.
 --branch reel-video: Video und Cover liegen auf dem Branch aus tools/reel_push.sh (Standard: main).
+--hook h03: verwendeter Hook-Clip, wird mit ins Log geschrieben.
 Schreibt bei Erfolg einen Eintrag in posts/reels-log.json (Datum, Ordner, Media-ID, Permalink).
 """
 import json
@@ -84,6 +85,7 @@ def main():
     if "--branch" in sys.argv:
         branch = sys.argv[sys.argv.index("--branch") + 1]
     raw = RAW.rsplit("/main", 1)[0] + "/" + branch
+    hook = sys.argv[sys.argv.index("--hook") + 1] if "--hook" in sys.argv else None
 
     video = os.path.join(folder, "reel.mp4")
     cover = os.path.join(folder, "cover.jpg")
@@ -133,6 +135,7 @@ def main():
         "media_id": media_id,
         "permalink": info.get("permalink"),
         "branch": branch,
+        "hook": hook,
         "caption_first_line": caption.splitlines()[0][:120],
     }
     log = []

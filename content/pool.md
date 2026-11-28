@@ -156,3 +156,21 @@ Haltung und Bilder (Aufwachen, Klarheit, Verantwortung übernehmen), nicht Esote
 
 **Was nie ins Reel darf:** dasselbe wie beim Karussell, zusätzlich keine Musik (Lizenz), keine Bilder von Personen
 außer David selbst im Hook-Clip.
+
+**Caption-Beispiel (Ton, nicht zum Kopieren) – zu Hook „36 Prozent“:**
+
+> Du zahlst für Software, die du nicht benutzt. Und tief drin weißt du das schon.
+>
+> Nicht, weil du nachlässig bist. Sondern weil niemand dir je beigebracht hat, loszulassen, was mal sinnvoll war. Das Abo läuft weiter, so wie manche Gewohnheit weiterläuft, lange nachdem sie dir nichts mehr gibt.
+>
+> 36 Prozent aller Software-Lizenzen in Unternehmen werden nie benutzt. Nie. (Zylo SaaS Management Index 2026)
+>
+> Die Zahl ist nicht das Problem. Das Problem ist, dass du den Moment verpasst, in dem du hinschaust. Heute wäre so ein Moment.
+>
+> Wenn du willst, dass dein Büro aufhört, Geld für Gewohnheiten auszugeben: Kommentier AUTOMATION, ich zeig dir, wie wir das für Makler lösen. Wenn du Teil davon sein willst, statt nur zuzuschauen: Kommentier PARTNER.
+>
+> #ki #softwarekosten #unternehmertum #mittelstand #zatori
+
+Warum das passt: setzt bei einem inneren Muster an (Loslassen, Gewohnheit, Hinschauen), bleibt bei einer belegten Zahl,
+verspricht nichts, lädt zweifach ein. Was nicht passt: Angst, Druck, „du verlierst jeden Tag Geld“, Heilsversprechen,
+Einkommensbeispiele.
