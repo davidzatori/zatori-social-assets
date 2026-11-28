@@ -10,6 +10,7 @@
 - `posts/reels/<datum>-<slug>/` – tägliches Reel: `spec.json`, `cover.jpg`, `caption.txt`, `timeline.json` (das Video liegt nur auf dem Branch `reel-video`, siehe unten)
 - `posts/reels-log.json` – Protokoll aller Reel-Veröffentlichungen
 - `tools/make_reel.py` + `tools/reel_capture.js` – rendert aus einer Zeilen-Spezifikation ein 1080×1920-Video (Chromium-Frames → ffmpeg), Stimme je Zeile aus `--audio DIR`
+- `tools/tts_fetch.py` + `content/tts.json` – holt die Stimme je Zeile vom eigenen TTS-Dienst (Davids Stimme); Zugang per Netzwerk-Secret, nicht im Repo
 - `tools/reel_push.sh` – legt `reel.mp4` per Force-Push auf den Orphan-Branch `reel-video` (ohne Historie, täglich ersetzt; hält `main` klein). Der Branch `reel-2026-11-28-ki-abo-friedhof` ist ein leerer Testrest und kann in GitHub gelöscht werden
 - `tools/publish_reel.py` – veröffentlicht ein Reel (REELS-Container, `is_ai_generated`, `--branch`, `--dry-run`)
 

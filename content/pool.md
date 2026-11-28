@@ -125,8 +125,9 @@ letzten Post-Ordner aus `posts/log.json`.
 - `text` (Einblendung): verdichtet, 3 bis 8 Wörter. Die Stimme sagt den Satz, die Schrift zeigt den Kern.
   Ziffern hier erlaubt. Für die Stat-Zeile zusätzlich `value` (z. B. „+108 %“).
 
-**Stimme:** nur der Stimmklon „david“ (ElevenLabs, Modell eleven_v4). Keine andere Stimme, keine Stille
-als Ersatz: ohne Stimme kein Reel. Tempo 1,14, Satzpausen 0,3 s (macht der Renderer).
+**Stimme:** nur Davids eigene, selbst gehostete Stimme (verbesserte Fassung aus dem Partner-Video; Dienst in
+`content/tts.json`, Abruf über `tools/tts_fetch.py`). Kein ElevenLabs, keine andere Stimme, keine Stille als Ersatz:
+ohne Stimme kein Reel. Tempo 1,14, Satzpausen 0,3 s (macht der Renderer).
 
 **Peak:** genau eine Zeile `"peak": true` (normalerweise die Quote), optional `"accent": "<Wort>"` für ein rotes
 Schlüsselwort. Nur dort erscheint Rot.
