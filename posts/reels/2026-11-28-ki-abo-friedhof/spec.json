@@ -1,0 +1,15 @@
+{
+  "kicker": "ABO-FRIEDHOF",
+  "lines": [
+    {"kind": "hook", "vo": "KI-Tools sind der neue Abo-Friedhof.", "text": "KI-Tools sind der neue Abo-Friedhof", "sub": "Die Ausgaben haben sich verdoppelt. Das Muster ist alt."},
+    {"kind": "stat", "vo": "Die Ausgaben für KI-Apps sind in einem Jahr um hundertacht Prozent gestiegen.", "value": "+108 %", "text": "mehr Ausgaben für KI-Apps in einem Jahr"},
+    {"kind": "point", "n": 1, "vo": "Ein Kollege testet einen KI-Assistenten, der nächste einen zweiten. Drei Monate später laufen beide weiter.", "text": "Jeder testet, keiner kündigt"},
+    {"kind": "point", "n": 2, "vo": "Texte entwerfen, zusammenfassen, Mails formulieren. Oft kann das eine Tool, was die anderen vier auch können. Bezahlt wird fünfmal.", "text": "Fünf Tools, eine Aufgabe"},
+    {"kind": "point", "n": 3, "vo": "Sechsunddreißig Prozent aller Software-Lizenzen werden nie benutzt. Nichts spricht dafür, dass KI-Abos die Ausnahme sind.", "text": "36 Prozent nutzt niemand", "sub": "auch bei KI-Abos"},
+    {"kind": "point", "n": 4, "vo": "Was hilft: ein Zuständiger pro Tool, der einmal im Quartal die Nutzung prüft. Was niemand öffnet, wird gekündigt.", "text": "Ein Zuständiger pro Tool", "sub": "einmal im Quartal prüfen"},
+    {"kind": "quote", "vo": "Ein KI-Abo ist auch nur ein Abo.", "text": "Ein KI-Abo ist auch nur ein Abo.", "peak": true, "accent": "Abo"},
+    {"kind": "cta", "vo": "Folge ZATORI AI für KI-Automatisierung ohne Buzzwords.", "text": "Folge @zatoriai", "sub": "KI-Automatisierung ohne Buzzwords"}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026",
+  "audio": {"tempo": 1.14, "gap": 0.30}
+}
