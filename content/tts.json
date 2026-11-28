@@ -1,0 +1,11 @@
+{
+  "_hinweis": "Eigener TTS-Dienst (Stimme David, verbesserte Fassung aus dem Partner-Video). url leer = nicht konfiguriert. Keine Schlüssel hier eintragen, die injiziert der Proxy der Cloud-Umgebung.",
+  "url": "",
+  "method": "POST",
+  "headers": {},
+  "body": {"text": "{text}", "language": "de"},
+  "body_type": "json",
+  "response": "audio",
+  "format": "wav",
+  "timeout": 180
+}
