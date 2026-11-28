@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "ABO-FRIEDHOF", "title": "KI-Tools sind der neue Abo-Friedhof", "sub": "Die Ausgaben haben sich verdoppelt. Das Muster dahinter ist alt."},
+    {"type": "stat", "value": "+108 %", "label": "mehr Ausgaben für KI-native Apps im Jahresvergleich"},
+    {"type": "point", "n": 1, "title": "Jeder testet, keiner kündigt", "body": "Ein Kollege probiert einen KI-Assistenten aus, der nächste einen zweiten. Drei Monate später laufen beide weiter."},
+    {"type": "point", "n": 2, "title": "Fünf Tools, eine Aufgabe", "body": "Texte entwerfen, zusammenfassen, Mails formulieren: Oft kann das eine Tool, was die anderen vier auch können. Bezahlt wird fünfmal."},
+    {"type": "point", "n": 3, "title": "Das alte Muster gilt auch hier", "body": "36 Prozent aller Software-Lizenzen werden nie benutzt. Nichts spricht dafür, dass KI-Abos die Ausnahme sind."},
+    {"type": "point", "n": 4, "title": "Was hilft: ein Zuständiger pro Tool", "body": "Wer das Abo verantwortet, prüft einmal im Quartal die Nutzung. Was niemand öffnet, wird gekündigt."},
+    {"type": "quote", "text": "Ein KI-Abo ist auch nur ein Abo."},
+    {"type": "cta", "title": "Folge @zatoriai", "body": "für KI-Automatisierung ohne Buzzwords."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026"
+}

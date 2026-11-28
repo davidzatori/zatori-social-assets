@@ -243,6 +243,9 @@ def main():
     if not 2 <= len(slides) <= 10:
         sys.exit("Ein Karussell braucht 2 bis 10 Slides.")
     os.makedirs(out_dir, exist_ok=True)
+    # Spezifikation mit ablegen, damit der Reel-Lauf das Thema wiederverwenden kann
+    import shutil
+    shutil.copy(spec_path, os.path.join(out_dir, "spec.json"))
     total = len(slides)
     paths = []
     for i, sl in enumerate(slides, start=1):

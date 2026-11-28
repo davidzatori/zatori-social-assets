@@ -110,3 +110,34 @@ Dream Outcome: "Wir sind denen voraus."
 - Umsatz- oder Gewinnzahlen von ZATORI
 - Rechts- oder Steuerberatung
 - Bilder von Personen
+
+## Reel-Regeln (tägliches Reel, 07:30 Uhr)
+
+Das Reel am Morgen ist die Video-Fassung des Karussells vom Vorabend: gleiche Serie, gleiche Fakten,
+**anderer Einstiegssatz** (aus der Hook-Bank oder neu, gleiche Schärfe). Quelle ist `spec.json` im
+letzten Post-Ordner aus `posts/log.json`.
+
+**Aufbau (6 bis 8 Zeilen):** hook → stat oder quote → 3 bis 4 × point → quote (Peak) → cta.
+
+**Je Zeile zwei Texte:**
+- `vo` (gesprochen): ganze, kurze Sätze. **Alle Zahlen ausgeschrieben** („sechsunddreißig Prozent“, nicht „36 %“).
+  Gesamt höchstens 520 Zeichen, Ziel 30 bis 45 Sekunden.
+- `text` (Einblendung): verdichtet, 3 bis 8 Wörter. Die Stimme sagt den Satz, die Schrift zeigt den Kern.
+  Ziffern hier erlaubt. Für die Stat-Zeile zusätzlich `value` (z. B. „+108 %“).
+
+**Stimme:** nur der Stimmklon „david“ (ElevenLabs, Modell eleven_v4). Keine andere Stimme, keine Stille
+als Ersatz: ohne Stimme kein Reel. Tempo 1,14, Satzpausen 0,3 s (macht der Renderer).
+
+**Peak:** genau eine Zeile `"peak": true` (normalerweise die Quote), optional `"accent": "<Wort>"` für ein rotes
+Schlüsselwort. Nur dort erscheint Rot.
+
+**CTA:** gesprochen „Folge ZATORI AI …“ (kein @-Zeichen in `vo`), eingeblendet „Folge @zatoriai“.
+Rotation wie beim Karussell (nach Anzahl der Einträge in `posts/reels-log.json`):
+1. „Kommentier AUTOMATION“ · 2. „Speichern für später“ · 3. „Folge @zatoriai“ · 4. „Schick das deinem Chef“.
+
+**Kennzeichnung:** „KI-generiert“ steht dauerhaft im Bild; der Publisher setzt `is_ai_generated`. Beides bleibt.
+
+**Caption:** wie beim Karussell (erster Satz = Hook, 3 bis 5 kurze Absätze, Quelle, CTA, max. 5 Hashtags,
+kein Siezen, keine Links). Ein Satz darf aufs Karussell verweisen („Die Langfassung steht als Karussell im Feed“).
+
+**Was nie ins Reel darf:** dasselbe wie beim Karussell, zusätzlich keine Musik (Lizenz), keine Bilder von Personen.
