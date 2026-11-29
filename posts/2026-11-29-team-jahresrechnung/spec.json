@@ -1,0 +1,49 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "DER RECHNER",
+      "title": "Zehn Leute. Ein Jahr. 89.400 Euro.",
+      "sub": "So viel Software kauft ein Team im Median. Rechne mit."
+    },
+    {
+      "type": "stat",
+      "value": "745 €",
+      "label": "pro Mitarbeiter und Monat gibt ein Unternehmen im Median für Software aus"
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Mal zwölf: 8.940 Euro pro Kopf",
+      "body": "745 Euro im Monat fallen niemandem auf. Aufs Jahr gerechnet sind es 8.940 Euro pro Mitarbeiter, ohne dass jemand eine Entscheidung getroffen hat."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Mal dein Team: 44.700 bis 178.800 Euro",
+      "body": "Fünf Leute: 44.700 Euro im Jahr. Zehn Leute: 89.400 Euro, zwanzig Leute: 178.800 Euro."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Davon nie benutzt: 32.184 Euro",
+      "body": "36 Prozent aller Lizenzen werden nie geöffnet. Bei zehn Leuten sind das 32.184 Euro im Jahr für nichts."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Jetzt mit deiner Zahl",
+      "body": "Der Median ist nicht dein Büro. Nimm deine Rechnungen, mal zwölf, mal Köpfe, und du weißt in zehn Minuten, wo du stehst."
+    },
+    {
+      "type": "quote",
+      "text": "Monatlich klingt klein. Jährlich ist es ein Budget."
+    },
+    {
+      "type": "cta",
+      "title": "Schick das deinem Chef",
+      "body": "oder dem Kollegen, der die Lizenzen verwaltet."
+    }
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026, 9.455 USD pro Kopf und Jahr"
+}
