@@ -1,0 +1,18 @@
+group: main
+topic: vorstellung
+kind: main
+title: Willkommen + Rückblick auf die Mail-Challenge
+---
+Schön, dass du da bist 👋
+
+Diese Woche sind wieder neue Gesichter in der ZATORI NATION dazugekommen. Herzlich willkommen! Falls du dich noch nicht vorgestellt hast, mach's gern hier im Thema. Drei Fragen reichen völlig:
+
+Wer bist du?
+Was machst du beruflich?
+Und was willst du mit KI in deinem Alltag verändern?
+
+Du musst kein Profi sein. Hier sitzen Leute, die gerade erst anfangen, genauso wie welche, die schon jeden Tag mit KI arbeiten. Genau diese Mischung macht's spannend.
+
+Kurzer Blick zurück: Die Challenge der Woche war deine nervigste Mail als KI-Vorlage. Heute ist der letzte Tag dafür. Wenn du deine Vorlage gebaut hast, poste sie noch schnell im Challenges-Thema, gern mit dem Prompt dazu. Und wenn du's nicht geschafft hast, auch kein Ding. Zwanzig Minuten heute Abend reichen locker ✍️
+
+Morgen startet die nächste Challenge. Wir sehen uns!
