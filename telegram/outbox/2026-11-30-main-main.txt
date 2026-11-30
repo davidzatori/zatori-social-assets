@@ -1,0 +1,19 @@
+group: main
+topic: challenges
+kind: main
+title: Challenge: Deine eigene FAQ mit KI
+---
+Neue Woche, neue Challenge 🚀
+
+Kennst du das? Es gibt diese drei, vier Fragen, die dir gefühlt jeder Kunde stellt. Und du beantwortest sie jedes Mal wieder von vorn, am Telefon, per Mail, im Chat.
+
+Deine Aufgabe diese Woche: Bau dir mit KI eine kleine FAQ mit deinen fünf häufigsten Kundenfragen.
+
+So gehst du vor:
+Schreib die fünf Fragen einfach so auf, wie Kunden sie wirklich stellen. Dann gibst du sie der KI und sagst ihr, wer du bist und wie du sprichst. Lass sie zu jeder Frage eine kurze, verständliche Antwort schreiben, ohne Fachchinesisch.
+
+Ein Beispiel: „Ich bin Immobilienmaklerin. Hier sind die fünf Fragen, die Verkäufer mir am häufigsten stellen. Schreib zu jeder eine Antwort in drei bis vier Sätzen, freundlich und klar.“
+
+Danach liest du alles durch und korrigierst, was nicht stimmt oder nicht nach dir klingt. Das Ergebnis kannst du in Mails, auf deiner Website oder als Vorlage im Handy nutzen.
+
+Dauert keine halbe Stunde. Poste deine FAQ oder deinen Prompt bis Sonntag hier im Thema, dann lernen alle was davon 💡
