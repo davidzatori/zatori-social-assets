@@ -1,0 +1,48 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "DER WORKFLOW",
+      "title": "So schreibt sich eine Rechnung selbst.",
+      "sub": "Vom angenommenen Angebot bis zur Zahlungserinnerung. Ohne dass jemand tippt."
+    },
+    {
+      "type": "quote",
+      "text": "Jede Rechnung enthält nur Daten, die schon im Angebot standen."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Ausgangslage: alles doppelt getippt",
+      "body": "Angebot angenommen, dann Kundendaten, Positionen und Beträge noch einmal in die Rechnung übertragen. Jedes Mal von Hand, jedes Mal mit Fehlerrisiko."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Schritt 1: Die Annahme ist der Auslöser",
+      "body": "Der Kunde bestätigt das Angebot per Klick oder Mail. Das ist das Signal, mehr braucht der Ablauf nicht."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Schritt 2: Rechnung aus dem Angebot",
+      "body": "Positionen, Beträge und Adresse kommen direkt aus dem Angebot. Nummer, Datum und Zahlungsziel setzt der Ablauf selbst."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Schritt 3: Versand und Nachfassen",
+      "body": "Die Rechnung geht als PDF raus und landet in der Buchhaltung. Bleibt die Zahlung aus, erinnert der Ablauf nach Frist von allein."
+    },
+    {
+      "type": "quote",
+      "text": "Aus 20 Minuten pro Rechnung werden zwei. Konservativ geschätzt."
+    },
+    {
+      "type": "cta",
+      "title": "Kommentier AUTOMATION",
+      "body": "und ich schick dir, wie wir das für Makler lösen."
+    }
+  ],
+  "source": "Zeitangaben: konservative Schätzung aus unseren Abläufen, kein Messwert"
+}
