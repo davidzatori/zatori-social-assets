@@ -1,0 +1,21 @@
+group: main
+topic: praxis
+kind: main
+title: Prompt des Tages: Fachchinesisch in einfache Worte übersetzen
+---
+Prompt des Tages 💡
+
+Du weißt genau, was du meinst. Dein Kunde leider nicht. Gerade bei Verträgen, Angeboten oder Fachbegriffen schaltet das Gegenüber oft schon nach dem zweiten Satz ab.
+
+Mit diesem Prompt machst du aus deinem Text etwas, das wirklich jeder versteht:
+
+```
+Hier ist ein Text, den ich einem Kunden schicken will. Schreib ihn so um, dass ihn jemand ohne Vorwissen sofort versteht. Kurze Sätze, keine Fachbegriffe, und wenn ein Fachbegriff wirklich nötig ist, erklär ihn in einem halben Satz. Der Inhalt darf sich nicht ändern. Wenn etwas unklar ist, frag mich, statt zu raten.
+
+Mein Text:
+[hier deinen Text einfügen]
+```
+
+Gut ist der für Kundenmails, Erklärungen zu Angeboten oder die Antwort auf „Was machst du eigentlich genau?“.
+
+Anpassen kannst du ihn ganz einfach: Schreib dazu, wer der Leser ist, zum Beispiel „für jemanden, der zum ersten Mal eine Wohnung kauft“. Und lies am Ende selbst nochmal drüber, ob fachlich alles stimmt 👀
