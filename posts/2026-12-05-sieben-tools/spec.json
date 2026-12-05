@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "ABO-FRIEDHOF", "title": "Sieben Tools. Sieben Rechnungen. Sieben Passwörter.", "sub": "Und niemand weiß mehr, wofür. Der Lizenzpreis ist nur der Anfang."},
+    {"type": "stat", "value": "81 %", "label": "der Software-Ausgaben laufen an der IT vorbei. Deshalb hat niemand die vollständige Liste."},
+    {"type": "point", "n": 1, "title": "Sieben Rechnungen, sieben Mal prüfen", "body": "Jede Rechnung muss jemand öffnen, zuordnen und buchen. Bei sieben Tools sieben Mal im Monat, bei zwanzig Tools zwanzig Mal."},
+    {"type": "point", "n": 2, "title": "Sieben Zugänge, die jemand pflegt", "body": "Neuer Kollege: sieben Konten anlegen. Kollege geht: sieben Konten löschen. Wird eins vergessen, läuft die Lizenz weiter. So entstehen die 36 Prozent, die nie benutzt werden."},
+    {"type": "point", "n": 3, "title": "Sieben Orte, an denen Daten liegen", "body": "Dieselbe Kundenadresse steht in drei Tools, und in zweien ist sie veraltet. Abgleichen kostet Zeit, nicht abgleichen kostet Vertrauen."},
+    {"type": "point", "n": 4, "title": "Was hilft: eine einzige Liste", "body": "Ein Blatt: Tool, Zweck, Zuständiger, Kosten, Kündigungsfrist. Was keinen Zweck mehr hat, kommt auf den Friedhof."},
+    {"type": "quote", "text": "Ein Tool kostet mehr, als auf der Rechnung steht."},
+    {"type": "cta", "title": "Speichern für später", "body": "und beim nächsten Software-Abo einmal nachrechnen."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026"
+}
