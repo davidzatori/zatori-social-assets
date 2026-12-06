@@ -1,0 +1,18 @@
+group: main
+topic: vorstellung
+kind: main
+title: Willkommen + Rückblick auf die FAQ-Challenge
+---
+Hey und herzlich willkommen 👋
+
+Ein paar neue Leute haben in den letzten Tagen den Weg in die ZATORI NATION gefunden. Schön, dass du da bist! Wenn du dich noch nicht vorgestellt hast, dann mach das gern heute hier im Thema. Drei kurze Antworten reichen:
+
+Wer bist du?
+Was machst du?
+Und was willst du mit KI in deinem Alltag verändern?
+
+Ganz egal, ob du KI bisher nur mal ausprobiert hast oder schon täglich damit arbeitest. Hier lernt jeder von jedem.
+
+Und ein kurzer Blick auf die Challenge der Woche: Es ging um deine eigene kleine FAQ. Also die fünf Fragen, die dir Kunden ständig stellen, mit KI in kurze, klare Antworten verwandelt. Heute ist der letzte Tag dafür. Falls du's noch nicht gemacht hast, eine halbe Stunde heute Abend reicht locker. Teil deine FAQ oder deinen Prompt danach im Challenges-Thema 💡
+
+Morgen gibt's die nächste Challenge. Bis dann!
