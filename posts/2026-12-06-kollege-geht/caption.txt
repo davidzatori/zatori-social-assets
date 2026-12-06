@@ -1,0 +1,15 @@
+Ein Kollege geht. Seine Software bleibt. Und läuft im Median für 8.940 Euro im Jahr weiter, wenn niemand kündigt.
+
+Die Rechnung ist simpel: 745 Euro gibt ein Unternehmen im Median pro Mitarbeiter und Monat für Software aus. Geht jemand, verschwindet der Mensch. Die Lizenzen nicht.
+
+Monat eins: 745 Euro, die niemand merkt, weil die Rechnung aussieht wie immer. Nach einem Quartal: 2.235 Euro. Nach einem Jahr: 8.940 Euro pro Abgang. Rechenbeispiel: drei Abgänge im Jahr, niemand kündigt, macht 26.820 Euro für Konten, die keiner mehr öffnet.
+
+Genau so entstehen die 36 Prozent aller Lizenzen, die nie benutzt werden. Nicht aus Nachlässigkeit, sondern weil der Austritt nirgends mit der Software verknüpft ist.
+
+Die Gegenrechnung kostet zehn Minuten: ein Blatt pro Abgang mit Tool, Zugang, Kündigungsdatum und Zuständigem. Am letzten Arbeitstag ausgefüllt, und die Rechnung endet mit dem Vertrag.
+
+Quelle: Zylo SaaS Management Index 2026 (9.455 USD pro Kopf und Jahr, 36 Prozent ungenutzte Lizenzen). Beträge sind ein Rechenbeispiel auf Basis des Medians.
+
+Folge @zatoriai für KI-Automatisierung ohne Buzzwords. Wenn du wissen willst, wie wir Austritte und Lizenzen bei Maklern automatisch zusammenbringen: Kommentier AUTOMATION.
+
+#softwarekosten #ki #automatisierung #mittelstand #zatori

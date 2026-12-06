@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DER RECHNER", "title": "Ein Kollege geht. Seine Software bleibt.", "sub": "8.940 Euro im Jahr, wenn niemand kündigt. Rechne mit."},
+    {"type": "stat", "value": "745 €", "label": "pro Mitarbeiter und Monat gibt ein Unternehmen im Median für Software aus. Auch für den, der nicht mehr da ist."},
+    {"type": "point", "n": 1, "title": "Monat eins: 745 Euro, die niemand merkt", "body": "Der Zugang läuft weiter, die Rechnung kommt wie immer, der Betrag ist unverändert. Nichts fällt auf, weil sich nichts geändert hat."},
+    {"type": "point", "n": 2, "title": "Nach einem Quartal: 2.235 Euro", "body": "Drei Monate später hat noch niemand in die Lizenzliste geschaut. Genau so entstehen die 36 Prozent, die nie benutzt werden."},
+    {"type": "point", "n": 3, "title": "Nach einem Jahr: 8.940 Euro pro Abgang", "body": "Rechenbeispiel: Gehen drei Leute im Jahr und niemand kündigt, sind es 26.820 Euro. Für Konten, die keiner mehr öffnet."},
+    {"type": "point", "n": 4, "title": "Die Gegenrechnung: eine Austrittsliste", "body": "Ein Blatt pro Abgang: Tool, Zugang, Kündigungsdatum, Zuständiger. Zehn Minuten am letzten Arbeitstag, und die Rechnung endet mit dem Vertrag."},
+    {"type": "quote", "text": "Software kündigt sich nicht von selbst."},
+    {"type": "cta", "title": "Folge @zatoriai", "body": "für KI-Automatisierung ohne Buzzwords."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026, 9.455 USD pro Kopf und Jahr; Rechenbeispiel"
+}
