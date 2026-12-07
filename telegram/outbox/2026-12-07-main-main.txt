@@ -1,0 +1,19 @@
+group: main
+topic: challenges
+kind: main
+title: Challenge: Dein Jahresrückblick mit KI
+---
+Neue Woche, neue Challenge 🚀
+
+Der Dezember ist da und das Jahr ist fast rum. Die meisten von uns rennen trotzdem einfach weiter, ohne mal kurz zurückzuschauen. Genau das machen wir diese Woche, mit KI als Gesprächspartner.
+
+Deine Aufgabe: Lass dich von der KI durch einen kleinen Jahresrückblick für deine Arbeit führen.
+
+So gehst du vor:
+Sag der KI, was du beruflich machst, und bitte sie, dir nacheinander Fragen zu stellen. Nicht alle auf einmal, sondern eine nach der anderen. Du antwortest einfach so, wie du redest, gern auch per Sprachnachricht.
+
+Ein Beispiel: „Ich bin Versicherungsmakler. Stell mir nacheinander fünf Fragen zu meinem Arbeitsjahr: was gut lief, was mich am meisten Zeit gekostet hat und was ich nächstes Jahr anders machen will. Fass am Ende alles in fünf Sätzen zusammen.“
+
+Am Ende hast du eine kurze Zusammenfassung und meistens auch eine Sache, die du ab Januar anders machen willst.
+
+Dauert etwa 20 Minuten. Poste bis Sonntag hier im Thema, was dein wichtigster Punkt fürs nächste Jahr ist 💡
