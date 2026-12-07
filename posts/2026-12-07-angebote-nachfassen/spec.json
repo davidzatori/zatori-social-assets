@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DER WORKFLOW", "title": "Dieser Ablauf dauerte zwanzig Minuten. Jetzt zwei.", "sub": "Angebote nachfassen, ohne Liste und ohne Wiedervorlage im Kopf."},
+    {"type": "quote", "text": "Die meisten Angebote sterben nicht am Nein. Sie sterben an der Stille danach."},
+    {"type": "point", "n": 1, "title": "Angebot raus, dann Funkstille", "body": "Nach drei Tagen weiß niemand mehr, wer schon geantwortet hat. Die Liste lebt im Kopf einer einzigen Person."},
+    {"type": "point", "n": 2, "title": "Das System merkt sich jedes Angebot", "body": "Jede versendete Angebotsmail landet automatisch mit Datum in einer Tabelle. Niemand trägt etwas ein."},
+    {"type": "point", "n": 3, "title": "Nach drei Tagen fragt es nach", "body": "Keine Antwort im Postfach? Dann geht eine kurze, freundliche Erinnerung raus. Als Entwurf zum Freigeben oder direkt."},
+    {"type": "point", "n": 4, "title": "Antwort erkannt, Aufgabe erstellt", "body": "Kommt eine Antwort, stoppt die Erinnerung und du bekommst eine Aufgabe: anrufen, anpassen, abschließen."},
+    {"type": "quote", "text": "Nachfassen ist kein Fleiß. Es ist ein Ablauf."},
+    {"type": "cta", "title": "Schick das deinem Chef", "body": "oder dem Kollegen, der die Lizenzen verwaltet."}
+  ],
+  "source": "Zeitangaben: konservative Schätzung aus unserer Praxis, kein Messwert"
+}
