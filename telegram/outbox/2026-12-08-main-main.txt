@@ -1,0 +1,23 @@
+group: main
+topic: praxis
+kind: main
+title: Prompt des Tages: Persönlicher Jahresgruß statt Massenmail
+---
+Prompt des Tages 🎄
+
+Jetzt kommt wieder die Zeit der Jahresend-Mails. Und ehrlich, die meisten davon klingen gleich. „Wir danken für die gute Zusammenarbeit…“ und weg damit.
+
+Dabei merkt sich ein Kunde vor allem eins: dass du dich an ihn erinnerst. Mit diesem Prompt kriegst du in zwei Minuten einen Gruß, der wirklich nach dir klingt:
+
+```
+Schreib mir einen kurzen Jahresgruß an einen Kunden. Maximal 6 Sätze, locker und herzlich, kein Werbe-Ton. Nimm Bezug auf das, was wir dieses Jahr zusammen gemacht haben, und ende mit einem guten Wunsch fürs neue Jahr. Keine Floskeln wie „gute Zusammenarbeit“.
+
+Kunde: [Vorname]
+Was wir dieses Jahr gemacht haben: [1–2 Stichpunkte]
+Etwas Persönliches, falls du es weißt: [z. B. neues Büro, Umzug, Urlaub]
+Mein Ton: [z. B. Du oder Sie, eher witzig oder eher ruhig]
+```
+
+Gut ist der für deine wichtigsten Kunden, Partner oder Leute, mit denen du gern wieder arbeiten willst.
+
+Anpassen kannst du ihn ganz leicht: Gib ihm einfach eine alte Mail von dir mit und schreib „schreib in meinem Stil“. Und lies kurz drüber, bevor du auf Senden drückst ✍️
