@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DIE CHECKLISTE", "title": "Fünf Fragen, bevor Kundendaten ins Tool wandern.", "sub": "Zum Abhaken, bevor du das nächste Abo abschließt."},
+    {"type": "stat", "value": "71,1 %", "label": "der Unternehmen halten digitale Souveränität für sehr wichtig oder geschäftskritisch"},
+    {"type": "point", "n": 1, "title": "Wo liegen die Daten wirklich?", "body": "Nicht die Website fragen, sondern den Vertrag lesen. Die Region steht meist in den Nutzungsbedingungen, nicht auf der Startseite."},
+    {"type": "point", "n": 2, "title": "Wer kann noch darauf zugreifen?", "body": "Support, Subunternehmer, KI-Funktionen des Anbieters. Jeder Zugriff gehört aufgeschrieben, bevor der erste Kunde drinsteht."},
+    {"type": "point", "n": 3, "title": "Was passiert beim Wechsel?", "body": "Kannst du alles exportieren, in einem Format, das ein anderes Tool liest? Und wird nach der Kündigung wirklich gelöscht?"},
+    {"type": "point", "n": 4, "title": "Gibt es eine europäische Alternative?", "body": "Nicht aus Prinzip, sondern zum Vergleich. 32,4 Prozent der Unternehmen würden eine europäische Lösung nehmen, auch wenn sie nur 90 Prozent kann."},
+    {"type": "point", "n": 5, "title": "Wer im Team weiß das alles?", "body": "Wenn die Antwort eine einzige Person ist, hast du kein Wissen, sondern ein Risiko. Eine Seite im Wiki reicht."},
+    {"type": "cta", "title": "Kommentier AUTOMATION", "body": "und ich schick dir, wie wir das für Makler lösen."}
+  ],
+  "source": "Quelle: Foundry/plusserver, Studie Digitale Souveränität 2026"
+}
