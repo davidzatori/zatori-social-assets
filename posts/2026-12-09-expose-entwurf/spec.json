@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "MAKLER-MITTWOCH", "title": "Exposé-Text in 30 Sekunden.", "sub": "Nicht perfekt. Aber ein Entwurf, den du nur noch korrigierst."},
+    {"type": "stat", "value": "+15 %", "label": "Produktivität mit KI-Assistenz, gemessen an 5.172 Mitarbeitern. Ungleich verteilt: am meisten gewinnt, wer Routine abgibt."},
+    {"type": "point", "n": 1, "title": "Objektdaten rein, Rohtext raus", "body": "Wohnfläche, Baujahr, Lage, Ausstattung aus deiner Erfassung werden zum ersten Entwurf. Ohne leere Seite."},
+    {"type": "point", "n": 2, "title": "Drei Fassungen statt einer", "body": "Portal-Text, Kurzversion für Social Media, Langfassung fürs PDF. Gleiche Fakten, anderer Ton."},
+    {"type": "point", "n": 3, "title": "Jede Zahl prüfst du selbst", "body": "Flächen, Baujahr, Energiewerte: Der Entwurf übernimmt sie aus deinen Daten. Freigeben tust du sie gegen die Unterlagen."},
+    {"type": "point", "n": 4, "title": "Du liest gegen, du gibst frei", "body": "Der Entwurf ersetzt nicht dein Urteil. Er ersetzt die zwanzig Minuten vor dem leeren Dokument."},
+    {"type": "quote", "text": "Die KI schreibt den Entwurf. Du schreibst das Exposé."},
+    {"type": "cta", "title": "Speichern für später", "body": "und beim nächsten Software-Abo einmal nachrechnen."}
+  ],
+  "source": "Quelle: Brynjolfsson, Li & Raymond, Quarterly Journal of Economics 2025"
+}
