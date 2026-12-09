@@ -1,0 +1,20 @@
+group: main
+topic: makler
+kind: main
+title: Praxisbeispiel Makler: Eigentümer nach der Besichtigung auf dem Laufenden halten
+---
+Kennst du das? Drei Besichtigungen am Samstag, alles lief gut. Und am Montag ruft der Eigentümer an und fragt: „Und, wie war's?“ Du hattest es dir fest vorgenommen, nur kam halt was dazwischen 🏡
+
+Genau hier kann dir KI richtig Arbeit abnehmen. So geht's:
+
+1. Sprich direkt nach jeder Besichtigung zwei Minuten ins Handy. Wer war da, was hat gefallen, was nicht, gibt's echtes Interesse.
+
+2. Lass die KI daraus eine kurze Rückmeldung an den Eigentümer machen. Freundlich, ehrlich, ohne Namen der Interessenten. Zum Beispiel: „Mach aus diesen Notizen eine kurze Nachricht an den Eigentümer. Sachlich, positiv, mit den zwei wichtigsten Rückmeldungen und dem nächsten Schritt.“
+
+3. Am Ende der Woche fasst sie dir alle Besichtigungen in einem Wochenbericht zusammen. Das wirkt professionell und du musst nicht mehr suchen.
+
+4. Kurz drüberlesen, abschicken, fertig.
+
+Der Eigentümer fühlt sich gut betreut und du musst nicht mehr hinterhertelefonieren.
+
+Wie haltet ihr eure Eigentümer gerade auf dem Laufenden? 👇

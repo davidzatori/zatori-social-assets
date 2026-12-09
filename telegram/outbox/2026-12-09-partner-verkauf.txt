@@ -1,0 +1,18 @@
+group: partner
+topic: verkauf
+kind: verkauf
+title: Einwand der Woche: „Ich geb doch meine Kundendaten nicht in eine KI“
+---
+Einwand der Woche 🛡️
+
+„Ich geb doch meine Kundendaten nicht in eine KI.“
+
+Den hört ihr gerade bestimmt öfter. Und ehrlich gesagt: Das ist ein guter Einwand. Wer so fragt, nimmt seine Kunden ernst. Also bitte nicht wegwischen, sondern zustimmen.
+
+So kannst du antworten:
+
+„Find ich richtig, dass du da vorsichtig bist. Genau so sollte man an das Thema rangehen. Viele fangen deshalb erst mal mit Aufgaben an, in denen gar keine Kundendaten stecken. Texte vorformulieren, Abläufe planen, Ideen sammeln. Und bevor echte Daten ins Spiel kommen, schaut man sich genau an, wo die Daten liegen und wer Zugriff hat. Das gehört für mich einfach dazu.“
+
+Wichtig: Gebt keine Rechtsberatung und versprecht nichts. Ihr müsst nicht jede Detailfrage beantworten. Es reicht, ruhig zu zeigen, dass man KI auch verantwortungsvoll nutzen kann.
+
+Wie reagiert ihr bisher auf diesen Einwand? Schreibt's gern hier rein 👇
