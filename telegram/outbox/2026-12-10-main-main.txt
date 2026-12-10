@@ -1,0 +1,17 @@
+group: main
+topic: praxis
+kind: main
+title: Tool-Tipp: Lass dir zuerst Fragen stellen
+---
+Tool-Tipp für heute 💡
+
+Die meisten von uns schreiben der KI eine Aufgabe und nehmen dann, was kommt. Oft passt das Ergebnis nur so halb. Und dann geht das Nachbessern los.
+
+Probier mal einen kleinen Trick: Schreib ans Ende deiner Anfrage einfach „Stell mir zuerst drei Fragen, bevor du loslegst.“
+
+Die KI fragt dann nach dem, was ihr fehlt. Für wen ist der Text? Wie lang soll er sein? Welcher Ton passt? Du antwortest kurz, und das Ergebnis sitzt meistens schon beim ersten Mal viel besser.
+
+Das klappt bei Mails genauso wie bei Angeboten, Social-Media-Posts oder der Planung für nächste Woche. Kostet dich eine Minute mehr am Anfang und spart dir oft drei Runden Korrektur.
+
+Und jetzt seid ihr dran 👇
+Was ist dein bester Kniff, damit die KI gleich beim ersten Versuch liefert, was du brauchst? Schreib ihn hier rein, gern auch ganz kurz.
