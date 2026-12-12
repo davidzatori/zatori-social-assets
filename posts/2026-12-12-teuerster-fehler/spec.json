@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "ABO-FRIEDHOF", "title": "Der teuerste Fehler ist nicht der Preis.", "sub": "Es ist, dass niemand kündigt, was keiner mehr benutzt."},
+    {"type": "quote", "text": "Die Rechnung zeigt den Preis. Nicht, wer das Tool noch öffnet."},
+    {"type": "point", "n": 1, "title": "Der Preis wird verhandelt, die Nutzung nicht", "body": "Beim Kauf vergleichen alle Angebote. Danach fragt niemand mehr, ob das Tool noch geöffnet wird: 36 % aller Lizenzen werden nie genutzt."},
+    {"type": "point", "n": 2, "title": "Verlängerung ohne Entscheidung", "body": "Jahresverträge verlängern sich still, viele zum Jahreswechsel. Wer bis dahin nicht kündigt, hat entschieden, ohne es zu merken."},
+    {"type": "point", "n": 3, "title": "Zuständig ist niemand", "body": "81 % der Software-Ausgaben bucht die Fachabteilung, nur 15 % die IT. Wer gekauft hat, ist oft längst in einem anderen Projekt."},
+    {"type": "point", "n": 4, "title": "Die Gegenrechnung: ein Termin im Dezember", "body": "Alle Tools in eine Liste, pro Tool eine Frage: Wer hat es in den letzten 30 Tagen geöffnet? Niemand? Kündigen, bevor es sich verlängert."},
+    {"type": "quote", "text": "Teuer ist nicht, was du kaufst. Teuer ist, was du nicht kündigst."},
+    {"type": "cta", "title": "Folge @zatoriai", "body": "für KI-Automatisierung ohne Buzzwords."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026"
+}
