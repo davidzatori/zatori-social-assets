@@ -1,0 +1,49 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "DER RECHNER",
+      "title": "Jeder Monat Warten kostet 268 Euro. Pro Kopf.",
+      "sub": "Der Aufschieb-Rechner für dein Software-Budget. Rechne mit."
+    },
+    {
+      "type": "stat",
+      "value": "268 €",
+      "label": "pro Mitarbeiter und Monat für Lizenzen, die nie geöffnet werden"
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Die Basis: 745 mal 0,36",
+      "body": "745 Euro gibt ein Unternehmen im Median pro Kopf und Monat für Software aus. 36 Prozent der Lizenzen werden nie benutzt, macht 268 Euro, die jeden Monat einfach durchlaufen."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Ein Quartal verschoben: 804 Euro",
+      "body": "Im Januar wollte sich jemand darum kümmern. Im April sind es 804 Euro pro Kopf, die niemand mehr zurückholt."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Ein halbes Jahr: 1.608 Euro pro Kopf",
+      "body": "Bei fünf Leuten 8.040 Euro, bei zehn Leuten 16.080 Euro. Nicht für Software, sondern fürs Verschieben."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Die Gegenrechnung: ein Nachmittag",
+      "body": "Rechnungen der letzten drei Monate raussuchen und pro Tool fragen, wer es zuletzt geöffnet hat. Was keiner nennt, wird zum Monatsende gekündigt."
+    },
+    {
+      "type": "quote",
+      "text": "Aufschieben ist das teuerste Abo."
+    },
+    {
+      "type": "cta",
+      "title": "Kommentier AUTOMATION",
+      "body": "und ich schick dir, wie wir das für Makler lösen."
+    }
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026, Rechenbeispiel auf Basis des Medians"
+}
