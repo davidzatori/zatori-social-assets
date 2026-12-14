@@ -1,0 +1,17 @@
+group: main
+topic: challenges
+kind: main
+title: Challenge: Deine Abwesenheitsnotiz und Übergabe vor den Feiertagen
+---
+Neue Woche, neue Challenge 🚀
+
+Die Feiertage kommen näher und bei vielen steht bald die Pause an. Und dann kommt jedes Jahr dieselbe Hektik: Abwesenheitsnotiz schnell zusammentippen, irgendwem erklären, was liegen bleibt, und hoffen, dass nichts anbrennt.
+
+Deine Aufgabe diese Woche: Lass dir von der KI deine Abwesenheitsnotiz und eine kurze Übergabe-Notiz schreiben.
+
+So gehst du vor:
+Erzähl der KI, was du machst, wann du weg bist und wer dich vertritt. Dann zählst du einfach auf, was gerade offen ist, ruhig durcheinander, so wie es dir einfällt. Die KI macht daraus eine freundliche Abwesenheitsnotiz und eine übersichtliche Liste für deine Vertretung oder für dich selbst im Januar.
+
+Ein Beispiel: „Ich bin Finanzberaterin und vom 23.12. bis 2.1. nicht erreichbar. Schreib mir eine kurze, herzliche Abwesenheitsnotiz. Und mach aus meinen offenen Punkten eine Liste, mit der ich im Januar sofort weitermachen kann.“
+
+Dauert etwa 15 Minuten. Poste bis Sonntag hier im Thema deine Notiz oder deinen Prompt, dann haben alle was davon 🎄
