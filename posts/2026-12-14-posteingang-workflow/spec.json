@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DER WORKFLOW", "title": "Der Posteingang sortiert sich selbst.", "sub": "Vier Schritte, bis nur noch die Entscheidung bei dir landet."},
+    {"type": "stat", "value": "+15 %", "label": "Produktivität misst die beste Studie zu KI im Arbeitsalltag. Der Posteingang ist genau so ein Fall."},
+    {"type": "point", "n": 1, "title": "Lesen und einordnen", "body": "Jede eingehende Mail wird gelesen und einer Kategorie zugeordnet: Anfrage, Schaden, Rechnung, Termin, Rest. Noch bevor jemand sie öffnet."},
+    {"type": "point", "n": 2, "title": "Dem Vorgang zuordnen", "body": "Absender und Betreff werden mit dem CRM abgeglichen. Die Mail hängt am richtigen Kunden, nicht in einem Sammelpostfach."},
+    {"type": "point", "n": 3, "title": "Entwurf statt Antwort", "body": "Für Standardfälle liegt ein Antwortentwurf bereit. Du liest, änderst ein Wort, gibst frei. Die KI schickt nichts allein raus."},
+    {"type": "point", "n": 4, "title": "Unklares kommt auf die Liste", "body": "Was nicht eindeutig ist, landet in einer kurzen Liste für einen Menschen. Dort gehört es hin."},
+    {"type": "quote", "text": "Die KI antwortet nicht. Sie sortiert. Du entscheidest."},
+    {"type": "cta", "title": "Kommentier AUTOMATION", "body": "und ich schick dir, wie wir das für Makler lösen."}
+  ],
+  "source": "Quelle: Brynjolfsson, Li & Raymond, Quarterly Journal of Economics 2025"
+}
