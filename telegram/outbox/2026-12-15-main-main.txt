@@ -1,0 +1,27 @@
+group: main
+topic: praxis
+kind: main
+title: Prompt des Tages: Ruhig auf eine verärgerte Mail antworten
+---
+Prompt des Tages 💡
+
+Kurz vor den Feiertagen liegen bei vielen die Nerven blank. Und dann landet so eine Mail im Postfach, bei der dir erst mal der Puls hochgeht. Ein Kunde ist sauer und du willst am liebsten sofort zurückschreiben.
+
+Mach vorher kurz diesen Umweg:
+
+```
+Ein Kunde hat mir eine verärgerte Nachricht geschickt. Sag mir zuerst in zwei Sätzen, was ihn wirklich stört und was er von mir braucht. Schreib mir dann eine Antwort mit höchstens 8 Sätzen. Ruhig, freundlich und klar, ohne Rechtfertigung und ohne Floskeln. Versprich nichts, was ich dir nicht genannt habe. Wenn dir etwas fehlt, frag mich zuerst.
+
+Nachricht des Kunden:
+[hier einfügen, ohne Namen und Vertragsdaten]
+
+Was aus meiner Sicht passiert ist:
+[2–3 Stichpunkte]
+
+Was ich anbieten kann:
+[z. B. Rückruf morgen, neuer Termin]
+```
+
+Gut ist der für Beschwerden, Missverständnisse und alle Mails, die du sonst tagelang vor dir herschiebst.
+
+Anpassen kannst du ihn über die letzte Zeile: Je genauer du sagst, was du anbieten kannst, desto brauchbarer wird die Antwort. Und lies sie nochmal in Ruhe durch, bevor du sie abschickst ✍️
