@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DIE CHECKLISTE", "title": "Vier Punkte vor dem Jahreswechsel.", "sub": "Ein Nachmittag im Dezember, damit das Software-Budget im Januar keine Überraschungen hat."},
+    {"type": "stat", "value": "78 %", "label": "der IT-Verantwortlichen hatten im letzten Jahr unerwartete Softwarekosten. 61 % mussten deswegen ein Projekt streichen."},
+    {"type": "point", "n": 1, "title": "Alle Abos auf eine Liste", "body": "Rechnungen der letzten drei Monate, Kartenabrechnung, Postfach nach „Ihre Rechnung“ durchsuchen. Was nicht auf der Liste steht, kann niemand steuern."},
+    {"type": "point", "n": 2, "title": "Jede Lizenz bekommt einen Namen", "body": "Zu jedem Tool die Frage: Wer hat es im letzten Monat geöffnet? Im Median werden 36 Prozent der Lizenzen nie benutzt. Wer gegangen ist, gibt seine zurück."},
+    {"type": "point", "n": 3, "title": "Kündigungsfristen in den Kalender", "body": "Jahresverträge verlängern sich still. Trag jeden Stichtag vier Wochen vorher als Termin ein, mit dem Namen der Person, die entscheidet."},
+    {"type": "point", "n": 4, "title": "Das Wissen aus einem Kopf holen", "body": "Such den einen Ablauf, den nur eine Person kennt, und schreib ihn auf eine Seite. Das ist die Vorarbeit für jede Automatisierung im neuen Jahr."},
+    {"type": "quote", "text": "Was im Dezember auf der Liste steht, überrascht im Januar niemanden."},
+    {"type": "cta", "title": "Speichern für später", "body": "und beim nächsten Software-Abo einmal nachrechnen."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026"
+}
