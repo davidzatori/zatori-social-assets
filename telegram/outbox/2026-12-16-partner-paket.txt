@@ -1,0 +1,25 @@
+group: partner
+topic: inhaltspaket
+kind: paket
+title: Inhaltspaket: Keine Angst mehr vor Tabellen
+---
+📦 Inhaltspaket 16.12.2026
+
+Um Tabellen hab ich immer einen großen Bogen gemacht.
+
+Sobald irgendwo eine Formel drinstand, war ich raus. Dann hab ich lieber mit dem Taschenrechner daneben gesessen.
+
+Heute beschreib ich der KI einfach in normalen Worten, was ich brauche:
+„In Spalte A steht das Datum, in Spalte B der Betrag. Ich will die Summe pro Monat sehen.“
+
+Sie gibt mir die Formel und erklärt mir, was sie macht. Ich probier sie an ein paar Zeilen aus, die ich selbst nachrechnen kann. Passt das, nehm ich sie für den Rest.
+
+Die Tabelle selbst muss ich dafür gar nicht hochladen.
+
+Ich bin dadurch kein Zahlenmensch geworden. Aber ich schieb's nicht mehr vor mir her.
+
+Um welche Aufgabe machst du gern einen Bogen? 🙈
+
+#KI #Büroalltag #Selbstständig
+
+Tipp: Passt gut heute oder morgen Vormittag auf LinkedIn. Für den WhatsApp-Status reichen der erste Satz und die Frage am Ende. Teil ihn nur, wenn's bei dir wirklich so ist, oder tausch die Tabelle gegen dein eigenes Beispiel.

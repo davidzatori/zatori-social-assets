@@ -1,0 +1,22 @@
+group: main
+topic: makler
+kind: main
+title: Praxisbeispiel Makler: Aus Notizen wird ein Exposé-Text
+---
+Praxisbeispiel für Makler 🏡
+
+Du warst gerade im Objekt, hast alles im Kopf und eigentlich müsste heute noch das Exposé fertig werden. Und dann sitzt du vor dem leeren Feld und schreibst am Ende doch wieder „lichtdurchflutet“ und „ruhige Lage“.
+
+Mit KI geht das entspannter:
+
+1. Geh durchs Objekt und sprich ins Handy, was dir auffällt. Nicht nur die Eckdaten. Auch, wo morgens die Sonne reinkommt oder wo man gern sitzen würde.
+
+2. Sag der KI, für wen das Objekt passt, zum Beispiel für ein Paar, das viel von zu Hause arbeitet. Dann lass sie schreiben: „Mach aus diesen Notizen einen Exposé-Text. Konkret, ohne Floskeln. Nutze nur, was in den Notizen steht, und erfinde nichts dazu.“
+
+3. Frag danach: „Welche Angaben fehlen einem Interessenten noch?“ So merkst du früh, was du beim Eigentümer noch nachfragen solltest.
+
+4. Prüf jede Zahl und jede Aussage selbst, bevor der Text rausgeht. Das nimmt dir die KI nicht ab.
+
+Adresse und Namen lässt du beim Reinkopieren einfach weg.
+
+Welches Wort kannst du in Exposés nicht mehr lesen? Schreib's mal drunter 😄

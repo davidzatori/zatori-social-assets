@@ -1,0 +1,20 @@
+group: partner
+topic: verkauf
+kind: verkauf
+title: Einwand der Woche: „KI ist nichts für mich“
+---
+Einwand der Woche 💭
+
+„KI ist nichts für mich, ich bin kein Technikmensch.“
+
+Dahinter steckt oft gar kein Nein. Viele haben einfach Sorge, sich dumm anzustellen. Oder sie haben's einmal probiert und es kam nur Quatsch raus. Deshalb hilft es nicht, jetzt Funktionen aufzuzählen. Frag lieber nach.
+
+So könntest du antworten:
+
+„Kann ich gut verstehen. Hast du's schon mal ausprobiert oder ist es eher so ein Gefühl? Du musst dafür nichts programmieren. Du schreibst einfach in normalen Sätzen, was du brauchst, so wie in einer Nachricht an einen Kollegen. Wenn du magst, nehmen wir eine Aufgabe von dir und schauen zusammen, was rauskommt. Und wenn's dir nichts bringt, weißt du wenigstens, woran du bist.“
+
+Wichtig: Lass die andere Person selbst tippen oder sprechen. Wer einmal selbst ein brauchbares Ergebnis gesehen hat, braucht keine lange Erklärung mehr.
+
+Und bleib ehrlich. KI macht auch Fehler und passt nicht für jede Aufgabe. Wenn jemand danach immer noch sagt, das ist nichts für mich, dann ist das völlig okay.
+
+Wann habt ihr den Satz zuletzt gehört und was habt ihr geantwortet? 👇
