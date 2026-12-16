@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "MAKLER-MITTWOCH", "title": "Besichtigungstermin in drei Mails. Nicht zwölf.", "sub": "Terminabstimmung frisst Stunden. Sie lässt sich fast komplett abgeben."},
+    {"type": "stat", "value": "+15 %", "label": "Produktivität mit KI-Assistenz, gemessen an 5.172 Mitarbeitern. Am meisten gewinnt, wer Routine abgibt. Terminabstimmung ist Routine."},
+    {"type": "point", "n": 1, "title": "Anfrage kommt, Vorschlag geht raus", "body": "Ein Interessent fragt an. Die KI liest deinen Kalender und schickt drei freie Zeitfenster. Ohne dass du hinsiehst."},
+    {"type": "point", "n": 2, "title": "Zusage landet im Kalender", "body": "Der Interessent wählt. Termin, Adresse und Kontaktdaten stehen im Kalender. Bestätigung geht automatisch raus."},
+    {"type": "point", "n": 3, "title": "Erinnerung am Vortag", "body": "Am Abend vorher eine kurze Nachricht an beide Seiten. Wer nicht kann, sagt ab, statt nicht zu kommen."},
+    {"type": "point", "n": 4, "title": "Absage? Neuer Vorschlag. Sofort.", "body": "Fällt ein Termin aus, bekommt der Interessent direkt neue Zeitfenster. Du erfährst es nur noch aus dem Kalender."},
+    {"type": "quote", "text": "Du gehst zur Besichtigung. Den Weg dorthin organisiert die Maschine."},
+    {"type": "cta", "title": "Folge @zatoriai", "body": "für KI-Automatisierung ohne Buzzwords."}
+  ],
+  "source": "Quelle: Brynjolfsson, Li & Raymond, Quarterly Journal of Economics 2025"
+}
