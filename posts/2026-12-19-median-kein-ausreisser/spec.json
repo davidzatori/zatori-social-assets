@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "ABO-FRIEDHOF", "title": "745 Euro pro Kopf. Das ist der Median.", "sub": "Nicht der Ausreißer. Der Normalfall, auch wenn sich deine Rechnung kleiner anfühlt."},
+    {"type": "stat", "value": "745 €", "label": "pro Mitarbeiter und Monat gibt ein Unternehmen im Median für Software aus. Die Hälfte liegt darüber."},
+    {"type": "point", "n": 1, "title": "Median heißt: die Hälfte zahlt mehr", "body": "Der Wert kommt aus über 40 Millionen Lizenzen und ist kein Extremfall, sondern die Mitte. Wer glaubt, weit darunter zu liegen, hat meist nicht zusammengerechnet."},
+    {"type": "point", "n": 2, "title": "Die Summe steht auf keiner Rechnung", "body": "81 Prozent der Software-Ausgaben bucht die Fachabteilung, nur 15 Prozent die IT. Die 745 Euro verteilen sich auf viele kleine Beträge, Karten und Postfächer."},
+    {"type": "point", "n": 3, "title": "Ein Drittel davon öffnet niemand", "body": "36 Prozent aller Lizenzen werden nie benutzt. Der Median ist also nicht nur hoch, er ist zu einem Drittel leer."},
+    {"type": "point", "n": 4, "title": "Und er wächst gerade schneller", "body": "Die Ausgaben für KI-native Apps haben sich im Jahresvergleich mehr als verdoppelt, plus 108 Prozent. Jedes neue Tool landet obendrauf, selten ersetzt es ein altes."},
+    {"type": "quote", "text": "Der Median ist nicht der Ausreißer. Der Ausreißer ist, wer nachrechnet."},
+    {"type": "cta", "title": "Schick das deinem Chef", "body": "oder dem Kollegen, der die Lizenzen verwaltet."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026, 9.455 USD pro Kopf und Jahr"
+}
