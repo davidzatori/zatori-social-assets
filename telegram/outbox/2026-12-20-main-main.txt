@@ -1,0 +1,18 @@
+group: main
+topic: vorstellung
+kind: main
+title: Willkommen + Rückblick auf die Feiertags-Challenge
+---
+Willkommen in der ZATORI NATION 👋
+
+Auch kurz vor Weihnachten sind wieder neue Leute dazugekommen. Schön, dass du hier bist! Wenn du dich noch nicht vorgestellt hast, nutz doch den ruhigen Sonntag dafür. Erzähl uns einfach kurz:
+
+Wer bist du?
+Was machst du?
+Und was willst du mit KI in deinem Alltag verändern?
+
+Ob du gerade erst reinschnupperst oder schon jeden Tag mit KI arbeitest, ist ganz egal. Jede Vorstellung hilft den anderen, sich zu vernetzen.
+
+Und dann noch die Challenge der Woche: Abwesenheitsnotiz und Übergabe vor den Feiertagen. Heute ist der letzte Tag dafür und ehrlich gesagt der perfekte Moment. Ein paar Minuten jetzt, und du gehst mit einem guten Gefühl in die Pause, weil im Januar nichts verloren geht. Teil deine Notiz oder deinen Prompt gern im Challenges-Thema 🎄
+
+Morgen kommt die nächste Challenge. Bis dann!
