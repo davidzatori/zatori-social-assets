@@ -1,0 +1,49 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "DER RECHNER",
+      "title": "Plus 108 Prozent. Rechne das mal weiter.",
+      "sub": "Was die Wachstumsrate bei KI-Tools mit deinem Budget macht."
+    },
+    {
+      "type": "stat",
+      "value": "+108 %",
+      "label": "mehr Ausgaben für KI-native Apps im Jahresvergleich"
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Die Basis: aus 100 werden 208",
+      "body": "Plus 108 Prozent heißt: Aus jedem Euro für KI-Tools wurden in einem Jahr 2,08 Euro. Nicht ein bisschen mehr, sondern mehr als das Doppelte."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Mit deiner Zahl: 500 werden 1.040",
+      "body": "Gibt dein Team heute 500 Euro im Monat für KI-Tools aus, wären es bei gleichem Tempo in einem Jahr 1.040. Aufs Jahr 12.480 statt 6.000."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Zwei Jahre gleiches Tempo: 433",
+      "body": "Bleibt die Rate, werden aus 100 nach zwei Jahren 433. Niemand beschließt das. Es passiert, weil jeder etwas testet und keiner etwas kündigt."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Die Gegenrechnung: eine Seite",
+      "body": "Alle KI-Abos auf eine Liste, daneben, wer es zuletzt genutzt hat. Was zweimal dieselbe Aufgabe erledigt, wird einmal gekündigt."
+    },
+    {
+      "type": "quote",
+      "text": "Verdoppelung fällt nicht auf. Sie kommt in Monatsraten."
+    },
+    {
+      "type": "cta",
+      "title": "Folge @zatoriai",
+      "body": "für KI-Automatisierung ohne Buzzwords."
+    }
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026, Hochrechnung als Rechenbeispiel"
+}
