@@ -16,6 +16,7 @@ Aufruf:
 --dry-run legt den Container an und wartet auf FINISHED, veröffentlicht aber nicht.
 --branch reel-video: Video und Cover liegen auf dem Branch aus tools/reel_push.sh (Standard: main).
 --hook h03: verwendeter Hook-Clip, wird mit ins Log geschrieben.
+--schlange <id> --platz morgen|abend: Video aus der Reel-Schlange (content/REEL-SCHLANGE.md), kommt mit ins Log.
 Schreibt bei Erfolg einen Eintrag in posts/reels-log.json (Datum, Ordner, Media-ID, Permalink).
 """
 import json
@@ -23,6 +24,9 @@ import os
 import subprocess
 import sys
 import time
+
+os.environ["TZ"] = "Europe/Berlin"
+time.tzset()
 
 API = "https://graph.instagram.com/v21.0"
 RAW = "https://raw.githubusercontent.com/davidzatori/zatori-social-assets/main"
@@ -86,6 +90,10 @@ def main():
         branch = sys.argv[sys.argv.index("--branch") + 1]
     raw = RAW.rsplit("/main", 1)[0] + "/" + branch
     hook = sys.argv[sys.argv.index("--hook") + 1] if "--hook" in sys.argv else None
+    schlange = sys.argv[sys.argv.index("--schlange") + 1] if "--schlange" in sys.argv else None
+    platz = sys.argv[sys.argv.index("--platz") + 1] if "--platz" in sys.argv else None
+    if schlange and platz not in ("morgen", "abend"):
+        fail("--schlange braucht --platz morgen oder abend")
 
     video = os.path.join(folder, "reel.mp4")
     cover = os.path.join(folder, "cover.jpg")
@@ -136,6 +144,9 @@ def main():
         "permalink": info.get("permalink"),
         "branch": branch,
         "hook": hook,
+        "quelle": "schlange" if schlange else "hook",
+        "schlange_id": schlange,
+        "platz": platz,
         "caption_first_line": caption.splitlines()[0][:120],
     }
     log = []
