@@ -85,6 +85,12 @@ def flush():
     for pfad in auftraege:
         name = os.path.basename(pfad)
         job = json.load(open(pfad, encoding="utf-8"))
+        # Nur Aufträge von heute: liegengebliebene (z. B. nach einer Sperre) nie gesammelt nachposten
+        if name[:10] < time.strftime("%Y-%m-%d"):
+            job["ergebnis"] = {"zeit": time.strftime("%Y-%m-%d %H:%M"), "ok": False, "ausgabe": "verfallen: Auftrag nicht vom heutigen Tag"}
+            json.dump(job, open(f"{FAILED}/{name}", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            os.remove(pfad)
+            continue
         cap = "/tmp/caption.txt"
         open(cap, "w", encoding="utf-8").write(job.get("caption", ""))
         if job.get("art") == "reel":
