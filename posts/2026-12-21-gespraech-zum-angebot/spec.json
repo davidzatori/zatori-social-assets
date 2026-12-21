@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DER WORKFLOW", "title": "Vom Gespräch zum Angebot. Ohne Abendschicht.", "sub": "Ein Ablauf, der aus deinen Gesprächsnotizen einen Angebotsentwurf macht, den du nur noch prüfst."},
+    {"type": "quote", "text": "Das Angebot entsteht im Gespräch. Getippt wird es abends. Das ist der Fehler."},
+    {"type": "point", "n": 1, "title": "Ausgangslage: alles im Kopf", "body": "Nach dem Termin weißt du genau, was der Kunde braucht. Drei Tage später steht es immer noch nicht auf Papier."},
+    {"type": "point", "n": 2, "title": "Schritt 1: Die Notiz ist der Auslöser", "body": "Du sprichst oder tippst nach dem Termin fünf Sätze. Die KI zieht daraus Bedarf, Umfang und offene Fragen."},
+    {"type": "point", "n": 3, "title": "Schritt 2: Positionen aus deinem Katalog", "body": "Jede Leistung wird mit deinem eigenen Leistungskatalog abgeglichen. Was nicht passt, wird als Frage markiert, nicht erfunden."},
+    {"type": "point", "n": 4, "title": "Schritt 3: Entwurf in deiner Vorlage", "body": "Der Entwurf landet in deiner Angebotsvorlage und wartet. Du liest gegen, korrigierst, schickst ab."},
+    {"type": "quote", "text": "Aus 45 Minuten pro Angebot werden zehn. Konservativ geschätzt."},
+    {"type": "cta", "title": "Folge @zatoriai", "body": "für KI-Automatisierung ohne Buzzwords."}
+  ],
+  "source": "Zeitangaben: konservative Schätzung, kein Messwert"
+}
