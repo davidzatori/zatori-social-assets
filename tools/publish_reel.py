@@ -41,15 +41,23 @@ def curl(args):
         return {"error": {"message": f"Keine JSON-Antwort: {out.stdout[:300]} {out.stderr[:300]}"}}
 
 
+TOKEN = os.environ.get("IG_TOKEN", "").strip()  # GitHub Actions: Repository-Secret; sonst setzt der Proxy ihn
+
+
 def post(path, data):
     args = ["-X", "POST", f"{API}/{path}"]
+    if TOKEN:
+        args += ["--data-urlencode", f"access_token={TOKEN}"]
     for k, v in data.items():
         args += ["--data-urlencode", f"{k}={v}"]
     return curl(args)
 
 
 def get(path, fields):
-    return curl([f"{API}/{path}?fields={fields}"])
+    url = f"{API}/{path}?fields={fields}"
+    if TOKEN:
+        url += "&access_token=" + TOKEN
+    return curl([url])
 
 
 def fail(msg, payload=None):

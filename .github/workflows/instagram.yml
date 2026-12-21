@@ -1,0 +1,49 @@
+name: Instagram veröffentlichen
+
+# Veröffentlicht die Aufträge aus instagram/outbox/ (Reels und Karussells) auf @zatoriai.
+# Der Instagram-Token liegt als Repository-Secret IG_TOKEN und wird nie ausgegeben.
+# workflow_dispatch "check" prüft nur den Zugang (Ergebnis in instagram/status.txt).
+
+on:
+  push:
+    branches: [main]
+    paths: ['instagram/outbox/**']
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: 'flush = Outbox veröffentlichen, check = Zugang prüfen'
+        type: choice
+        options: [flush, check]
+        default: check
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  posten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Video-Branch holen
+        run: git fetch --depth 1 origin reel-schlange reel-video || true
+      - name: Pillow
+        run: python3 -c "import PIL" 2>/dev/null || python3 -m pip install -q pillow
+      - name: Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 tools/ig_outbox.py ${{ inputs.aktion || 'flush' }}
+      - name: Protokoll sichern
+        if: always()
+        run: |
+          git config user.name "ZATORI Social Autopilot"
+          git config user.email "noreply@zatoriai.com"
+          git add -A instagram posts/*.json content/reel-schlange.json
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Instagram: Protokoll $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          exit 1
