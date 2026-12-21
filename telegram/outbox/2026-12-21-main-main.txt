@@ -1,0 +1,17 @@
+group: main
+topic: challenges
+kind: main
+title: Challenge: Dein persönlicher KI-Steckbrief
+---
+Neue Woche, neue Challenge 🚀
+
+Kennst du das? Jedes Mal erklärst du der KI von vorne, wer du bist, was du machst und wie du schreibst. Und jedes Mal klingt die Antwort ein bisschen nach Lehrbuch statt nach dir.
+
+Deine Aufgabe diese Woche: Bau dir deinen persönlichen KI-Steckbrief. Das ist ein kurzer Text über dich, den du ab jetzt einfach vor deine Prompts kopierst.
+
+So gehst du vor:
+Lass dich von der KI interviewen. Sie soll dir eine Frage nach der anderen stellen, zu deinem Job, deinen Kunden, deinem Ton und dem, was dich nervt. Du antwortest ganz locker, so wie du redest. Am Ende fasst die KI alles in einem Steckbrief mit höchstens zehn Zeilen zusammen.
+
+Ein Beispiel zum Start: „Stell mir nacheinander zehn Fragen zu meiner Arbeit, damit du mich besser kennst. Danach schreib mir daraus einen kurzen Steckbrief, den ich künftig vor meine Anfragen setzen kann.“
+
+Dauert etwa 20 Minuten und passt perfekt in die ruhigeren Tage. Poste bis Sonntag hier im Thema deinen Steckbrief oder was dich beim Interview überrascht hat 🙌
