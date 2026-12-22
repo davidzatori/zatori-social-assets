@@ -12,9 +12,10 @@ Weihnachten W… aus `~/thedadofai/trailer-ein-tag`) gehen automatisch auf Insta
   z. B. Heiligabend), `gepostet` (Datum, Platz, Permalink).
 - Videos: Branch `reel-schlange` (wird NIE per Force-Push ersetzt, nur ergänzt), Ordner `posts/schlange/<id>/` mit
   `reel.mp4` (9:16, H.264, unter 95 MB) und `cover.jpg`.
-- Veröffentlichen: NICHT direkt. Die Aufgabe legt einen Auftrag nach `instagram/outbox/` und pusht; GitHub Actions
-  (`.github/workflows/instagram.yml`, Secret `IG_TOKEN`) veröffentlicht und verschiebt ihn nach `instagram/sent/` oder
-  `instagram/failed/` (Format im Kopf von `tools/ig_outbox.py`). Zugang prüfen: `instagram/status.txt`.
+- Veröffentlichen: DIREKT mit `python3 tools/publish_reel.py posts/schlange/<id> <caption> --branch reel-schlange
+  --schlange <id> --platz <platz>`, wie beim täglichen Karussell. Der Zugang kommt aus dem Netzwerk-Secret der
+  Cloud-Umgebung „Standard“; die Aufgabe muss in dieser Umgebung laufen. NICHT über `instagram/outbox/`: GitHub Actions
+  ist seit 21.12.2026 gesperrt (Davids Entscheidung 22.12.: vorerst ohne GitHub-Zahlung weiter).
 - Log: `posts/reels-log.json` (gemeinsam mit dem alten Hook-Reel-Autopiloten). Einträge der Schlange haben
   `"quelle": "schlange"` und `"platz": "morgen"` oder `"abend"`.
 
@@ -22,8 +23,7 @@ Weihnachten W… aus `~/thedadofai/trailer-ein-tag`) gehen automatisch auf Insta
 
 1. Platz bestimmen: Lauf vor 12:00 Berlin = `morgen`, sonst `abend`.
 2. Sperre: Gibt es in `posts/reels-log.json` schon einen Eintrag mit heutigem Datum, `quelle` `schlange` und diesem
-   `platz`, oder liegt in `instagram/outbox/` bzw. `instagram/sent/` schon ein Auftrag `<heute>-reel-<platz>-*.json`,
-   ist der Platz belegt → nichts tun.
+   `platz`, ist der Platz belegt → nichts tun. Fehlt die Datei noch, ist der Platz frei.
 3. Kandidaten: `status` `frei`, `abgenommen` `ja`, `nicht_vor` leer oder ≤ heute, `nur_am` leer oder = heute.
    Ein Eintrag mit `nur_am` = heute geht immer vor. Sonst kleinste `prioritaet`.
 4. Nie dasselbe Video zweimal. Nie zwei Videos derselben Serie direkt nacheinander, wenn ein anderes frei ist
