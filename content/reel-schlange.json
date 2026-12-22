@@ -5,7 +5,7 @@
       "id": "v1-amerika",
       "titel": "V1 „Amerika kriegt Mitarbeiter“",
       "prioritaet": 1,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "News 21.12.: KI-Mitarbeiter in den USA (Claude Duet, Google-Agent, OpenAI bedient den Mac), in der EU nicht verfügbar. ZATORI baut es selbst, Start 23.03.2027.",
       "sprechtext": "Amerika kriegt KI-Mitarbeiter. Deutschland kriegt eine Datenschutz-Folgenabschätzung. Claude Duet macht dein Postfach. Google verschenkt einen Agenten, der deinen Tag plant. OpenAI lässt die KI deinen Mac bedienen. Überall derselbe Satz: nicht in der EU. Kein Termin. Bitte warten. Dein Konkurrent in New York hat jetzt drei Assistenten. Du hast ein Faxgerät und Hoffnung. Ich warte nicht, bis irgendwer in Brüssel ausgeschlafen hat. Ich bau das selbst. Hier. ZATORI AI Manager. Start am 23. März. Warteliste: Link in Bio. Oder warte halt weiter.",
@@ -13,7 +13,11 @@
       "cta_im_video": "Link in Bio (Warteliste)",
       "nicht_vor": "2026-12-21",
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-22",
+        "platz": "morgen",
+        "permalink": "https://www.instagram.com/reel/DhPvckAqFIw/"
+      }
     },
     {
       "id": "v3-roboter",
