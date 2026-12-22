@@ -135,7 +135,7 @@
       "id": "k4-chat",
       "titel": "K4 „Ein Satz“ (ZATORI-Chat)",
       "prioritaet": 10,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Klick-Welt-Folge: ein Satz im ZATORI-Chat erledigt Termin, Einladung, Angebot, Erinnerung.",
       "sprechtext": "Zwölf Tabs offen. Fünf Passwörter. Und du nennst dich Chef? Bitte. Termin suchen. Mail tippen. Angebot im Ordner Final-Final-wirklich-final suchen. Zwanzig Minuten für eine Sache. Du bist nicht Unternehmer. Du bist dein eigener Praktikant. Unbezahlt. Jetzt guck. Ein Satz: Termin mit Müller Donnerstag zehn Uhr, schick ihm das Angebot von letzter Woche. Enter. Termin steht. Einladung raus. Angebot dran. Null Klicks. Und weil's so schön war: Erinner mich Freitag an Becker. Zack. Gemerkt. Merkt sich mehr als du. Tut mir nicht mal leid. Ein Satz. Erledigt. Du redest. Der ZATORI AI Manager schuftet. Warteliste ist offen. Oder klick halt weiter. zatoriai.com.",
@@ -143,7 +143,11 @@
       "cta_im_video": "Link in Bio (Warteliste)",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-22",
+        "platz": "abend",
+        "permalink": "https://www.instagram.com/reel/DhQjjjPTL4a/"
+      }
     },
     {
       "id": "k8-raum",

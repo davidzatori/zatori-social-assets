@@ -68,7 +68,8 @@ def fail(msg, payload=None):
 
 
 def public(url):
-    code = subprocess.run(["curl", "-sS", "-o", "/dev/null", "-w", "%{http_code}", url],
+    # HEAD statt Voll-Download: große Videos haben aus der Cloud-Umgebung den 60-s-Timeout gerissen (22.12.2026).
+    code = subprocess.run(["curl", "-sS", "-I", "-L", "-o", "/dev/null", "-w", "%{http_code}", url],
                           capture_output=True, text=True, timeout=60).stdout.strip()
     return code == "200"
 
