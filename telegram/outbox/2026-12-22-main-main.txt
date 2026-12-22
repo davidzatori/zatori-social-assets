@@ -1,0 +1,22 @@
+group: main
+topic: praxis
+kind: main
+title: Prompt des Tages: Abläufe aus dem Kopf in eine Checkliste
+---
+Prompt des Tages 📋
+
+Zwischen den Jahren wird's bei vielen endlich mal ruhiger. Ein guter Moment für etwas, das sonst nie passiert: Abläufe, die du nur im Kopf hast, einmal aufschreiben.
+
+Neuen Kunden anlegen, Termin vorbereiten, Monatsabschluss. Du weißt, wie's geht. Aber irgendwas Kleines vergisst du trotzdem jedes Mal. Mit diesem Prompt wird daraus in ein paar Minuten eine Checkliste:
+
+```
+Ich möchte einen Ablauf aus meinem Arbeitsalltag als Checkliste festhalten. Ich erzähle dir einfach, wie ich ihn normalerweise mache, ungeordnet und so, wie es mir einfällt. Mach daraus eine nummerierte Checkliste mit kurzen Schritten in der richtigen Reihenfolge. Markiere die Schritte, die man leicht vergisst. Wenn dir eine Lücke auffällt, frag mich am Ende danach.
+
+Der Ablauf heißt: [z. B. Neukunden-Termin vorbereiten]
+
+So mache ich das: [einfach drauflos schreiben oder diktieren]
+```
+
+Gut ist der für alles, was du regelmäßig machst und jedes Mal neu im Kopf zusammensuchst.
+
+Anpassen kannst du ihn ganz leicht: Schreib statt „Checkliste“ einfach „Anleitung für eine Kollegin“. Dann kannst du die Aufgabe sogar abgeben ✅
