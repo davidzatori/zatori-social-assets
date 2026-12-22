@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DIE CHECKLISTE", "title": "Vier Punkte, bis ein Ablauf übergabefähig ist.", "sub": "Was nur in einem Kopf steckt, kann niemand übernehmen. Kein Kollege, keine KI."},
+    {"type": "stat", "value": "+15 %", "label": "Produktivität im größten Feldversuch zu KI am Arbeitsplatz (5.172 Mitarbeiter). Der Gewinn war ungleich verteilt."},
+    {"type": "point", "n": 1, "title": "Anfang und Ende festlegen", "body": "Womit startet der Ablauf: eine Mail, ein Anruf, ein Termin? Und woran erkennst du, dass er fertig ist: eine Datei, eine Antwort, ein Eintrag?"},
+    {"type": "point", "n": 2, "title": "Jeden Schritt als einen Satz", "body": "Wer macht was, womit, in welcher Reihenfolge. Ein Satz pro Schritt, ohne Abkürzungen, die nur du kennst."},
+    {"type": "point", "n": 3, "title": "Die Ausnahmen aufschreiben", "body": "Was passiert, wenn Daten fehlen oder der Kunde nicht antwortet? Die Ausnahmen sind der Teil, den der Kopf beim Erzählen vergisst."},
+    {"type": "point", "n": 4, "title": "Einmal zuschauen lassen", "body": "Gib die Seite einem Kollegen und schau zu, ohne zu helfen. Wo er nachfragt, fehlt ein Schritt."},
+    {"type": "quote", "text": "Was auf einer Seite steht, kann man übergeben. Der Rest bleibt an dir hängen."},
+    {"type": "cta", "title": "Schick das deinem Chef", "body": "oder dem Kollegen, der die Lizenzen verwaltet."}
+  ],
+  "source": "Quelle: Brynjolfsson, Li & Raymond, Quarterly Journal of Economics 2025"
+}
