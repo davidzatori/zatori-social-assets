@@ -22,5 +22,17 @@
     "schlange_id": "k4-chat",
     "platz": "abend",
     "caption_first_line": "Chef steht auf deiner Visitenkarte. Praktikant steht in deinem Kalender."
+  },
+  {
+    "date": "2026-12-23",
+    "folder": "posts/schlange/w1-blase",
+    "media_id": "18124960618983166",
+    "permalink": "https://www.instagram.com/reel/DhSBlMKPCl8/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "w1-blase",
+    "platz": "morgen",
+    "caption_first_line": "Du wartest auf den Knall. Deine Konkurrenz wartet auf gar nichts."
   }
 ]

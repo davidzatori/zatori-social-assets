@@ -279,7 +279,7 @@
       "id": "w1-blase",
       "titel": "W1 „Die KI-Blase“",
       "prioritaet": 20,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Weihnachts-News: Polymarket-Wetten auf das Platzen der KI-Blase; wer mit KI echt arbeitet, ist nicht betroffen.",
       "sprechtext": "Alle warten drauf, dass die KI-Blase platzt. So wie sie 2000 drauf gewartet haben, dass das Internet weggeht. Bei Polymarket wettet die Mehrheit, dass es noch dieses Jahr knallt. Elf Tage noch. Popcorn ist bereit. Meine Agenten interessiert das null. Die schreiben trotzdem jeden Morgen meine Angebote. Wenn die Blase platzt, fliegen die Zocker raus. Nicht die Leute, die mit KI echtes Geld verdienen. Du kannst weiter Kommentare unter Börsen-Videos schreiben. Oder anfangen. Kommentier Blase, und ich zeig dir, was bei mir läuft, während andere auf den Knall warten.",
@@ -287,7 +287,11 @@
       "cta_im_video": "Stichwort BLASE kommentieren (Pflicht, das Video sagt es so)",
       "nicht_vor": null,
       "nur_am": "2026-12-23",
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-23",
+        "platz": "morgen",
+        "permalink": "https://www.instagram.com/reel/DhSBlMKPCl8/"
+      }
     },
     {
       "id": "w2-heiligabend",
