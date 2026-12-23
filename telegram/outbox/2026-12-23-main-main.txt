@@ -1,0 +1,22 @@
+group: main
+topic: makler
+kind: main
+title: Praxisbeispiel Makler: Fehlende Unterlagen ohne ewiges Hinterherlaufen
+---
+Praxisbeispiel für Makler 🏡
+
+Der Auftrag ist da, du willst loslegen. Aber es fehlen noch Unterlagen vom Eigentümer. Du fragst einmal nach, dann noch mal, und irgendwann weißt du selbst nicht mehr, was schon da ist und was nicht.
+
+So kann dir KI das Hinterherlaufen leichter machen:
+
+1. Schreib der KI in deinen eigenen Worten auf, welche Unterlagen du für so einen Auftrag normalerweise brauchst. Welche das sind, weißt du am besten. Daraus macht sie dir eine saubere Vorlage für jeden neuen Auftrag.
+
+2. Lass dir eine freundliche Nachricht an den Eigentümer schreiben. Zum Beispiel: „Schreib eine kurze, freundliche Nachricht an einen Eigentümer. Liste auf, welche Unterlagen noch fehlen, und erklär bei jeder in einem Satz, wofür ich sie brauche.“
+
+3. Wenn was reinkommt, hakst du es ab und lässt dir eine kurze Erinnerung nur für den Rest machen. Kein Roman, nur das, was noch offen ist.
+
+4. Lies jede Nachricht drüber, bevor sie rausgeht. Namen und Adressen lässt du beim Reinkopieren einfach weg.
+
+Die Leute wissen dann genau, was du brauchst und warum. Das spart dir die dritte und vierte Nachfrage.
+
+Bei welcher Unterlage wartest du gefühlt immer am längsten? 👇
