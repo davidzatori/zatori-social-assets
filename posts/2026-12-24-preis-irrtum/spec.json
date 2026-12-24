@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "FALSCH GEDACHT", "title": "Beim Software-Kauf zählt nur der Preis.", "sub": "Falsch gedacht. Ein Drittel der Unternehmen würde für eine europäische Lösung sogar auf Funktionen verzichten."},
+    {"type": "stat", "value": "32,4 %", "label": "der Unternehmen würden eine europäische Lösung mit 90 % Funktionalität wählen. Unabhängig vom Preis."},
+    {"type": "point", "n": 1, "title": "Der Irrtum", "body": "Billiger gewinnt, Funktionen entscheiden, der Rest ist Kleingedrucktes. So haben viele jahrelang Software gekauft."},
+    {"type": "point", "n": 2, "title": "Was sich verschoben hat", "body": "71,1 % halten digitale Souveränität inzwischen für sehr wichtig oder geschäftskritisch. Wo Daten liegen und wer darauf zugreifen kann, ist Teil des Preises geworden."},
+    {"type": "point", "n": 3, "title": "Der versteckte Posten", "body": "Das Fundament für Datentransfers in die USA wackelt, Juristen halten eine Aussetzung für möglich. Wer dann wechseln muss, wechselt unter Zeitdruck."},
+    {"type": "point", "n": 4, "title": "Was stattdessen gilt", "body": "Drei Fragen vor dem Monatspreis: Wo liegen die Daten? Wer kann darauf zugreifen? Was kostet ein Wechsel? Erst dann vergleichst du Tarife."},
+    {"type": "quote", "text": "Günstig ist das Tool, das du nicht unter Zeitdruck wechseln musst."},
+    {"type": "cta", "title": "Kommentier AUTOMATION", "body": "und ich schick dir, wie wir das für Makler lösen."}
+  ],
+  "source": "Quelle: Foundry/plusserver, Studie Digitale Souveränität 2026"
+}
