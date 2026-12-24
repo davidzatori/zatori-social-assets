@@ -46,5 +46,17 @@
     "schlange_id": "w2-heiligabend",
     "platz": "morgen",
     "caption_first_line": "Du tippst an Heiligabend Rechnungen. Deine Familie tippt sich an die Stirn."
+  },
+  {
+    "date": "2026-12-24",
+    "folder": "posts/schlange/v3-roboter",
+    "media_id": "18113984618189949",
+    "permalink": "https://www.instagram.com/reel/DhVrVfVNQ2Q/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "v3-roboter",
+    "platz": "abend",
+    "caption_first_line": "Kein Anruf. Keine Absage. Ein Roboter hat dich gerade aussortiert."
   }
 ]

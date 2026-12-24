@@ -23,7 +23,7 @@
       "id": "v3-roboter",
       "titel": "V3 „Dein nächster Kunde ist ein Roboter“",
       "prioritaet": 2,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "News: KI-Agenten wählen bald Handwerker/Makler/Berater aus; wer für Agenten unsichtbar ist, verliert Aufträge still.",
       "sprechtext": "Ein Roboter hat sich gerade deine Website angeschaut. Du hast den Auftrag nicht bekommen. Und du wirst nie erfahren, warum. Laut Gartner treffen KI-Agenten bis 2028 mindestens 15 Prozent der täglichen Arbeitsentscheidungen selbst. Heißt: Ein Agent sucht den Handwerker. Den Makler. Den Berater. Dein Logo ist ihm egal. Dein Slogan auch. Dein Neffe, der die Website gebaut hat, sowieso. Leistungen unklar? Raus. Keine Bewertungen? Raus. Letztes Update 2019? Du bist digital tot. Keine Absage, kein Anruf. Nur Stille. Kommentier Check, und ich sag dir, ob dich ein Agent überhaupt findet.",
@@ -31,7 +31,11 @@
       "cta_im_video": "Stichwort CHECK kommentieren (Pflicht, das Video sagt es so)",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-24",
+        "platz": "abend",
+        "permalink": "https://www.instagram.com/reel/DhVrVfVNQ2Q/"
+      }
     },
     {
       "id": "v4-24-stunden",
