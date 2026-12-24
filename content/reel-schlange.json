@@ -297,7 +297,7 @@
       "id": "w2-heiligabend",
       "titel": "W2 „Heiligabend“",
       "prioritaet": 21,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Heiligabend: zwölf KI-Agenten arbeiten, der Chef sitzt am Tisch.",
       "sprechtext": "Heute arbeitet bei mir keiner. Außer zwölf KI-Agenten. Die kriegen kein Weihnachtsgeld und meckern trotzdem nicht. Du sitzt um 16 Uhr noch am Laptop, weil die Rechnung raus muss. Deine Familie guckt schon komisch. Ich sitz am Tisch und schaff die dritte Portion Rotkohl. Meine Agenten prüfen die Website und sortieren die Anfragen. Der Bericht kommt Montag um sieben. Du hast die Firma nicht gegründet, um an Heiligabend Mails zu tippen. Frohe Weihnachten. Leg das Handy weg. Aber erst folgen.",
@@ -305,7 +305,11 @@
       "cta_im_video": "Folgen („Aber erst folgen.“)",
       "nicht_vor": null,
       "nur_am": "2026-12-24",
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-24",
+        "platz": "morgen",
+        "permalink": "https://www.instagram.com/reel/DhUmTTqylld/"
+      }
     },
     {
       "id": "w3-abo",

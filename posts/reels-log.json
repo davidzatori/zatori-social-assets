@@ -34,5 +34,17 @@
     "schlange_id": "w1-blase",
     "platz": "morgen",
     "caption_first_line": "Du wartest auf den Knall. Deine Konkurrenz wartet auf gar nichts."
+  },
+  {
+    "date": "2026-12-24",
+    "folder": "posts/schlange/w2-heiligabend",
+    "media_id": "18225584074349631",
+    "permalink": "https://www.instagram.com/reel/DhUmTTqylld/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "w2-heiligabend",
+    "platz": "morgen",
+    "caption_first_line": "Du tippst an Heiligabend Rechnungen. Deine Familie tippt sich an die Stirn."
   }
 ]
