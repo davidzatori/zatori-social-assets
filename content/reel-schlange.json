@@ -136,6 +136,34 @@
       "gepostet": null
     },
     {
+      "id": "n3-bayern",
+      "titel": "N3 „Bayern baut eine KI-Fabrik“",
+      "prioritaet": 10,
+      "status": "frei",
+      "abgenommen": "ja",
+      "thema": "News: Telekom und Freistaat bauen eine KI-Gigafabrik bei Schweinfurt (Start 2027); die Zukunft kommt, dein Büro hängt am Drucker.",
+      "sprechtext": "Bayern baut eine KI-Fabrik. Dein Büro kämpft noch mit dem Drucker. Telekom und Freistaat haben heute unterschrieben: KI-Gigafabrik auf einem alten US-Kasernengelände bei Schweinfurt. Start 2027. Rechenpower für KI. Made in Bayern. Mit Brezn. Die Zukunft zieht in deine Nachbarschaft. Und du hängst noch Zettel an den Kühlschrank. Ich sitz in München. Meine Agenten laufen. Deine liegen noch im Stall. Kommentier BAYERN.",
+      "quelle_im_video": "Quelle: Telekom-Pressemitteilung, 21.12.2026",
+      "cta_im_video": "Stichwort BAYERN kommentieren (Pflicht, das Video sagt es so)",
+      "nicht_vor": null,
+      "nur_am": null,
+      "gepostet": null
+    },
+    {
+      "id": "n12-schluessel",
+      "titel": "N12 „Deine Chats sind bald nackt“",
+      "prioritaet": 11,
+      "status": "frei",
+      "abgenommen": "ja",
+      "thema": "News: Signal-Präsidentin warnt, KI-Agenten wollen Zugriff auf alles; Agenten nur das geben, was sie brauchen.",
+      "sprechtext": "Deine Chats werden bald mitgelesen. Auch der Satz „Ich schwör, ich bin gleich da“. Die Chefin von Signal sagt: Privatsphäre am Handy hat vielleicht noch zwei Jahre. KI-Agenten wollen alles. Mails, Kalender, Nachrichten. Und die Sprachnachricht, in der du über deinen Chef lästerst. Verschlüsselung hilft null, wenn der Agent dir über die Schulter glotzt wie deine Schwiegermutter. Du gibst der KI den Generalschlüssel und wunderst dich über die Party in deinem Wohnzimmer. Meine Agenten kriegen nur, was sie brauchen. Der Rest ist zu. Kommentier SCHLÜSSEL.",
+      "quelle_im_video": "Quelle: Signal-Präsidentin, Decoder-Podcast, 18.12.2026",
+      "cta_im_video": "Stichwort SCHLÜSSEL kommentieren (Pflicht, das Video sagt es so)",
+      "nicht_vor": null,
+      "nur_am": null,
+      "gepostet": null
+    },
+    {
       "id": "k4-chat",
       "titel": "K4 „Ein Satz“ (ZATORI-Chat)",
       "prioritaet": 10,
