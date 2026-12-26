@@ -361,7 +361,7 @@
       "id": "w4-werbefilm",
       "titel": "W4 „Werbefilm für null Euro“",
       "prioritaet": 23,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "KI macht Videos in 4K; Imagefilm ohne Drehtag statt 5.000-€-Agentur (Beispielbetrag).",
       "sprechtext": "Deine Werbeagentur will 5.000 Euro für einen Imagefilm? Und du hast Ja gesagt? Oh nein. KI macht jetzt Videos in 4K. ByteDance hat das Modell letzte Woche rausgehauen. Fürs Kino reicht's noch nicht ganz. Für dein Instagram schon lange. Dieses Video hier hat keinen Kameramann gesehen, keinen Beleuchter und keinen Catering-Wagen. Wer 2027 noch für jedes Reel einen Drehtag bucht, finanziert der Agentur den Skiurlaub. Kommentier Video, und ich zeig dir, wie ich meine mache.",
@@ -369,7 +369,11 @@
       "cta_im_video": "Stichwort VIDEO kommentieren (Pflicht, das Video sagt es so)",
       "nicht_vor": null,
       "nur_am": "2026-12-26",
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-26",
+        "platz": "abend",
+        "permalink": "https://www.instagram.com/reel/Dha0sFSSVIH/"
+      }
     },
     {
       "id": "w5-dazwischen",
