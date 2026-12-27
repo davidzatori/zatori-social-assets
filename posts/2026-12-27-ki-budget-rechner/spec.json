@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "hook", "kicker": "DER RECHNER", "title": "Dein KI-Budget für 2027 stimmt nicht.", "sub": "Weil du mit dem Betrag von heute planst. Rechne mit."},
+    {"type": "stat", "value": "+108 %", "label": "mehr Ausgaben für KI-native Apps im Jahresvergleich"},
+    {"type": "point", "n": 1, "title": "Aus 100 Euro werden 208", "body": "Plus 108 Prozent ist mehr als eine Verdopplung. Nimm deine KI-Kosten pro Monat und rechne mal 2,08."},
+    {"type": "point", "n": 2, "title": "Beispiel: 200 Euro im Monat", "body": "Bei gleichem Tempo sind es in einem Jahr 416 Euro im Monat. Aufs Jahr gerechnet 4.992 statt 2.400 Euro."},
+    {"type": "point", "n": 3, "title": "Noch ein Jahr: aus 100 werden 433", "body": "Das ist keine Prognose, nur dieselbe Rate zweimal. Es zeigt, was passiert, wenn niemand hinschaut."},
+    {"type": "point", "n": 4, "title": "Die Gegenrechnung passt auf eine Seite", "body": "Jedes KI-Abo mit Betrag, Aufgabe und einem Zuständigen. Machen zwei dasselbe, bleibt eins."},
+    {"type": "quote", "text": "Ein Budget ist eine Entscheidung. Eine Abbuchung ist keine."},
+    {"type": "cta", "title": "Folge @zatoriai", "body": "für KI-Automatisierung ohne Buzzwords."}
+  ],
+  "source": "Quelle: Zylo SaaS Management Index 2026; Hochrechnung ist ein Rechenbeispiel"
+}
