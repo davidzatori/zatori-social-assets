@@ -41,7 +41,7 @@
       "id": "v4-24-stunden",
       "titel": "V4 „Der 24-Stunden-Mitarbeiter“",
       "prioritaet": 3,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "News 22.12.: OpenAI-Modell arbeitet bis zu 24 Stunden an einer Aufgabe; Agenten laufen nachts.",
       "sprechtext": "Es gibt jetzt einen Mitarbeiter, der 24 Stunden durcharbeitet. Du brauchst nach dem Mittagessen schon ein Nickerchen. OpenAI sagt, sein neues Modell arbeitet bis zu 24 Stunden an einer einzigen Aufgabe. Abends rein, morgens fertig. Kein Kaffee. Keine Raucherpause. Kein: Montag ist nicht mein Tag. Dein Azubi braucht drei Tage für eine Excel-Tabelle. Die KI braucht eine Nacht für ein ganzes Projekt. Die Frage ist nur: Arbeitet sie für dich oder für deinen Konkurrenten? Meine Agenten laufen jede Nacht. Ich schlaf wie ein Baby. Kommentier Nacht, und ich zeig dir, was die machen, während du dich durch die vierte Netflix-Staffel quälst.",
@@ -49,7 +49,11 @@
       "cta_im_video": "Stichwort NACHT kommentieren (Pflicht, das Video sagt es so)",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-27",
+        "platz": "abend",
+        "permalink": "https://www.instagram.com/reel/DhdZemIhPLB/"
+      }
     },
     {
       "id": "v5-80-prozent",

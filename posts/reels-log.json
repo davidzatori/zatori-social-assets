@@ -82,5 +82,17 @@
     "schlange_id": "w5-dazwischen",
     "platz": "morgen",
     "caption_first_line": "Du bist nicht ausgebucht. Du gehst nur nicht ran."
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "posts/schlange/v4-24-stunden",
+    "media_id": "17998593993073834",
+    "permalink": "https://www.instagram.com/reel/DhdZemIhPLB/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "v4-24-stunden",
+    "platz": "abend",
+    "caption_first_line": "Du machst Feierabend. Deine Konkurrenz macht Nachtschicht. Ohne Personal."
   }
 ]
