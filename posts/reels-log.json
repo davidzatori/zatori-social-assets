@@ -70,5 +70,17 @@
     "schlange_id": "w4-werbefilm",
     "platz": "abend",
     "caption_first_line": "Dein letzter Drehtag hatte mehr Schnittchen als dein Reel Aufrufe."
+  },
+  {
+    "date": "2026-12-27",
+    "folder": "posts/schlange/w5-dazwischen",
+    "media_id": "18111488753362131",
+    "permalink": "https://www.instagram.com/reel/DhcUm-KhQfA/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "w5-dazwischen",
+    "platz": "morgen",
+    "caption_first_line": "Du bist nicht ausgebucht. Du gehst nur nicht ran."
   }
 ]

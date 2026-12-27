@@ -435,7 +435,7 @@
       "id": "w5-dazwischen",
       "titel": "W5 „Die KI redet dazwischen“",
       "prioritaet": 24,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Google-KI redet in Echtzeit; Warteschleife verliert Anrufer an den, der sofort rangeht.",
       "sprechtext": "Dein nächster Kundenservice unterbricht dich. Und hat trotzdem bessere Manieren als die Hotline deiner Krankenkasse. Google lässt die KI jetzt in Echtzeit reden, zuhören und mitschauen. Kein Funkgerät-Prinzip mehr, kein Bitte warten. Die KI antwortet, während du noch redest. Wie ein Mitarbeiter, nur ohne Kaffeepause und ohne: Da ist der Kollege gerade nicht da. Wer 2027 noch eine Warteschleife mit Panflöten-Musik hat, verliert jeden Anrufer an den, der sofort rangeht. Schick das deinem Lieblingsamt. Die brauchen das.",
@@ -443,7 +443,11 @@
       "cta_im_video": "Share-Trigger „Schick das deinem Lieblingsamt.“",
       "nicht_vor": null,
       "nur_am": "2026-12-27",
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-27",
+        "platz": "morgen",
+        "permalink": "https://www.instagram.com/reel/DhcUm-KhQfA/"
+      }
     }
   ]
 }
