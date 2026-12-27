@@ -1,0 +1,18 @@
+group: main
+topic: vorstellung
+kind: main
+title: Willkommen + Rückblick auf die Steckbrief-Challenge
+---
+Willkommen in der ZATORI NATION 👋
+
+Zwischen den Jahren haben viele endlich mal Luft, und genau jetzt sind wieder neue Leute dazugekommen. Schön, dass du da bist! Falls du dich noch nicht vorgestellt hast, mach's doch heute ganz entspannt. Erzähl uns einfach:
+
+Wer bist du?
+Was machst du?
+Und was willst du mit KI in deinem Alltag verändern?
+
+Du musst kein Profi sein. Gerade die Fragen von Einsteigern bringen hier oft die besten Gespräche ins Rollen.
+
+Und dann noch ein Blick auf die Challenge der Woche: dein persönlicher KI-Steckbrief. Also die KI dich interviewen lassen und daraus ein paar Zeilen über dich machen, die du ab jetzt vor deine Prompts setzt. Heute ist der letzte Tag dafür. Wenn du's schon gemacht hast, zeig uns deinen Steckbrief oder erzähl, was dich beim Interview überrascht hat. Das hilft allen, die noch zögern ☕
+
+Morgen gibt's die nächste Challenge, passend zum Jahresstart. Bis dann!
