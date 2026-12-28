@@ -1,0 +1,18 @@
+group: main
+topic: challenges
+kind: main
+title: Challenge: Deine erste Arbeitswoche 2027 mit KI vorbereiten
+---
+Challenge der Woche 🚀
+
+Neues Jahr, neue Challenge. Und diesmal eine, die dir am ersten Arbeitstag richtig Stress spart.
+
+Deine Aufgabe: Bereite mit der KI deine erste Arbeitswoche 2027 vor.
+
+So geht's: Schreib alles auf, was im Januar ansteht oder noch offen ist. Ganz ungeordnet, so wie's dir gerade einfällt. Dann gibst du der KI die Liste und sagst ungefähr so: „Sortier mir das in drei Gruppen: muss in der ersten Woche passieren, kann warten, kann weg. Und schlag mir vor, an welchem Tag ich was mache.“
+
+Zum Beispiel: Unterlagen fürs neue Jahr sammeln, drei Kunden zurückrufen, den Text auf der Website anpassen, neue Visitenkarten bestellen. Die KI macht daraus einen Plan von Montag bis Freitag, und du siehst sofort, was wirklich drängt.
+
+Bonus: Lass dir für die wichtigste Aufgabe gleich den ersten Schritt formulieren. Dann fängst du im Januar nicht bei null an.
+
+Das dauert keine halbe Stunde. Poste dein Ergebnis oder deine größte Erkenntnis bis Sonntag hier im Thema 💪
