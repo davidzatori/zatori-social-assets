@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"type":"hook","kicker":"Der Workflow","title":"Belege suchen ist kein Beruf.","sub":"Ein Ablauf, der Rechnungen einsammelt, zuordnet und dir nur noch die Lücken zeigt."},
+  {"type":"quote","text":"Der Beleg ist immer da. Nur nie da, wo du suchst."},
+  {"type":"point","n":1,"title":"Ausgangslage: verteilt auf fünf Orte","body":"Die Softwarerechnung liegt im Postfach, die Quittung im Auto, der Rest in irgendeinem Portal. Gesucht wird am Monatsende."},
+  {"type":"point","n":2,"title":"Schritt 1: Ein Eingang für alles","body":"Rechnungen aus dem Postfach werden automatisch weitergeleitet. Papier fotografierst du direkt, wenn du es bekommst."},
+  {"type":"point","n":3,"title":"Schritt 2: Die KI liest mit","body":"Absender, Datum, Betrag und Rechnungsnummer werden ausgelesen. Was unleserlich ist, wird markiert, nicht geraten."},
+  {"type":"point","n":4,"title":"Schritt 3: Lücken melden sich selbst","body":"Zahlungen und Belege werden abgeglichen. Auf deiner Liste steht nur noch, was fehlt. Du prüfst und gibst frei."},
+  {"type":"quote","text":"40 Belege, je drei Minuten: zwei Stunden im Monat. Konservativ geschätzt."},
+  {"type":"cta","title":"Schick das deinem Chef","body":"oder dem Kollegen, der die Lizenzen verwaltet."}
+ ],
+ "source":"Zeitangaben: Rechenbeispiel, Schätzung, kein Messwert"
+}
