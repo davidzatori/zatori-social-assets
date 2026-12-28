@@ -525,7 +525,7 @@
       "id": "k6-cockpit",
       "titel": "K6 „Dein Tag in 10 Sekunden“ (Cockpit)",
       "prioritaet": 14,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Klick-Welt-Folge: eine Startseite zeigt in zehn Sekunden, was heute zählt.",
       "sprechtext": "Fünfzig Mails vor dem Frühstück. Und du denkst, das ist arbeiten? Das ist Ertrinken mit Kalender. Postfach. WhatsApp. Zettel am Monitor. Alles brüllt. Du machst das Lauteste, nicht das Wichtigste. Abends: zwölf Stunden busy. Null geschafft. Aber hey, Inbox Zero. Jetzt anders. Cockpit auf. Zehn Sekunden. Drei Termine. Zwei Angebote warten. Eine Rechnung überfällig. Und ganz oben: das hier zuerst. Klick. Weg. Nächstes. Der ZATORI AI Manager hat aufgeräumt, während du noch den Wecker angeschrien hast. Kein Chaos. Kein Rumgeeier. Du machst, was Geld bringt. Der Rest wartet. Warteliste ist offen. zatoriai.com.",
@@ -533,7 +533,11 @@
       "cta_im_video": "Link in Bio (Warteliste)",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-28",
+        "platz": "morgen",
+        "permalink": "https://www.instagram.com/reel/Dhe5bI_KZld/"
+      }
     },
     {
       "id": "k7-content",

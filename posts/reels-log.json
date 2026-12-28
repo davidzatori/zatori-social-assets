@@ -94,5 +94,17 @@
     "schlange_id": "v4-24-stunden",
     "platz": "abend",
     "caption_first_line": "Du machst Feierabend. Deine Konkurrenz macht Nachtschicht. Ohne Personal."
+  },
+  {
+    "date": "2026-12-28",
+    "folder": "posts/schlange/k6-cockpit",
+    "media_id": "18005100780044228",
+    "permalink": "https://www.instagram.com/reel/Dhe5bI_KZld/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "k6-cockpit",
+    "platz": "morgen",
+    "caption_first_line": "Dein Postfach ist dein Chef. Und du hast nie gekündigt."
   }
 ]
