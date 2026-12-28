@@ -106,5 +106,17 @@
     "schlange_id": "k6-cockpit",
     "platz": "morgen",
     "caption_first_line": "Dein Postfach ist dein Chef. Und du hast nie gekündigt."
+  },
+  {
+    "date": "2026-12-28",
+    "folder": "posts/schlange/v5-80-prozent",
+    "media_id": "18119895365115050",
+    "permalink": "https://www.instagram.com/reel/Dhf-RIGhrb0/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "v5-80-prozent",
+    "platz": "abend",
+    "caption_first_line": "Du bist nicht skeptisch. Du bist nur spät dran."
   }
 ]

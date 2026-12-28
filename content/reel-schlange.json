@@ -59,7 +59,7 @@
       "id": "v5-80-prozent",
       "titel": "V5 „80 Prozent“",
       "prioritaet": 4,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "News: freelancermap-Umfrage, 92 % der Selbstständigen nutzen KI wöchentlich, rund 80 % täglich.",
       "sprechtext": "80 Prozent deiner Konkurrenz nutzen KI jeden Tag. Du hast ChatGPT einmal gefragt, wie man Plätzchen backt. Und die waren verbrannt. Freelancermap hat im November rund 3.300 Selbstständige gefragt. 92 Prozent nutzen KI jede Woche, rund 80 Prozent jeden Tag. Mehr als die Hälfte schafft damit mehr in derselben Zeit. Heißt: Während du noch überlegst, ob Sehr geehrte Damen und Herren zu steif ist, hat der andere drei Angebote raus. Und deinen Kunden. KI ist nix für mich ist das neue: Das Internet ist nur eine Mode. Schick das dem Kollegen, der das noch sagt. Bevor er's beim Insolvenzverwalter hört.",
@@ -67,7 +67,11 @@
       "cta_im_video": "Share-Trigger „Schick das dem Kollegen, der das noch sagt.“",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-28",
+        "platz": "abend",
+        "permalink": "https://www.instagram.com/reel/Dhf-RIGhrb0/"
+      }
     },
     {
       "id": "v6-kein-puls",
