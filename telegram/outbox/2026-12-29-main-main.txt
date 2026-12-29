@@ -1,0 +1,18 @@
+group: main
+topic: praxis
+kind: main
+title: Prompt des Tages: Dein Über-mich-Text, der nach dir klingt
+---
+Prompt des Tages ✍️
+
+Mal ehrlich: Wann hast du deinen Über-mich-Text zuletzt angeschaut? Auf der Website, im Profil, in der Mail-Signatur. Bei den meisten steht da seit Jahren dasselbe. Und oft klingt es eher nach Lebenslauf als nach dir.
+
+Der Jahreswechsel ist ein guter Moment, das zu ändern. Mit diesem Prompt hast du in ein paar Minuten einen neuen Entwurf:
+
+```
+Hilf mir, einen kurzen Über-mich-Text zu schreiben. Stell mir zuerst nacheinander 5 Fragen: was ich mache, für wen, was mir bei meiner Arbeit wichtig ist, was Kunden an mir schätzen und was mich privat ausmacht. Warte jeweils auf meine Antwort. Schreib danach zwei Versionen: eine mit 3 Sätzen fürs Profil und eine mit höchstens 8 Sätzen für die Website. Locker, in Ich-Form, keine Floskeln wie „mit Leidenschaft“ oder „kompetent“.
+```
+
+Gut ist der für deine Website, dein Social-Media-Profil oder die kurze Vorstellung vor einem Termin.
+
+Anpassen kannst du ihn ganz leicht: Gib ihm deinen alten Text mit und schreib dazu „mach das persönlicher“. Und lies am Ende laut vor, ob's wirklich nach dir klingt 🙂
