@@ -547,7 +547,7 @@
       "id": "k7-content",
       "titel": "K7 „Jede Woche sichtbar“ (Content)",
       "prioritaet": 15,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Klick-Welt-Folge: eine Woche Posts mit einem Klick, Knopf „frecher“.",
       "sprechtext": "Dein letzter LinkedIn-Post ist von März. Ich hab nachgeschaut. Nein. Aber du weißt, dass ich recht hab. Keine Zeit. Keine Idee. Eine Stunde für drei Sätze. Gelöscht. Morgen. Ganz sicher morgen. Und deine Konkurrenz? Postet jeden Tag. Mit schlechteren Ideen als deinen. Und holt sich trotzdem deine Kunden. So. Ein Klick: Woche planen. Der ZATORI AI Manager kennt dein Business, deine Kunden, deinen Ton. Fünf Posts. LinkedIn. Instagram. Fertig. Mit Bild. Mit Zeitplan. Einer zu brav? Sag: frecher. Zack. Wie dieses Video. Freigeben. Läuft die ganze Woche. Ohne dich. Jede Woche sichtbar. Ohne einen einzigen Gedanken dran zu verschwenden. Warteliste ist offen. zatoriai.com.",
@@ -555,7 +555,11 @@
       "cta_im_video": "Link in Bio (Warteliste)",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2026-12-29",
+        "platz": "morgen",
+        "permalink": "https://www.instagram.com/reel/DhheNxkhPjM/"
+      }
     },
     {
       "id": "k2-angebot",

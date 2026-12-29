@@ -118,5 +118,17 @@
     "schlange_id": "v5-80-prozent",
     "platz": "abend",
     "caption_first_line": "Du bist nicht skeptisch. Du bist nur spät dran."
+  },
+  {
+    "date": "2026-12-29",
+    "folder": "posts/schlange/k7-content",
+    "media_id": "18108139910058527",
+    "permalink": "https://www.instagram.com/reel/DhheNxkhPjM/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "k7-content",
+    "platz": "morgen",
+    "caption_first_line": "Dein LinkedIn ist kein Profil. Das ist eine Vermisstenanzeige."
   }
 ]
