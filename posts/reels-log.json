@@ -142,5 +142,17 @@
     "schlange_id": "v6-kein-puls",
     "platz": "abend",
     "caption_first_line": "Du hast keinen Personalmangel. Du hast nur Angst vor Kollegen ohne Puls."
+  },
+  {
+    "date": "2027-01-02",
+    "folder": "posts/schlange/k11-partner",
+    "media_id": "18110902124646631",
+    "permalink": "https://www.instagram.com/reel/Dhs2XWmtSfw/",
+    "branch": "reel-schlange",
+    "hook": null,
+    "quelle": "schlange",
+    "schlange_id": "k11-partner",
+    "platz": "abend",
+    "caption_first_line": "Du machst seit Jahren Vertrieb. Nur halt ohne Gehalt."
   }
 ]

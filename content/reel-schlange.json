@@ -611,7 +611,7 @@
       "id": "k11-partner",
       "titel": "K11 „Partner“ (ZATORI NATION Partnerprogramm)",
       "prioritaet": 19,
-      "status": "frei",
+      "status": "gepostet",
       "abgenommen": "ja",
       "thema": "Klick-Welt-Folge: Empfehlen mit eigenem Partner-Link, Provision jeden Monat (ohne Beträge/Prozentsätze).",
       "sprechtext": "Du bist der beste Verkäufer, den diese Firmen haben. Und sie wissen nicht mal, wie du heißt. Du empfiehlst. Die kassieren. Du kriegst einen Daumen hoch. Und nicht mal einen Kaffee. Schau zu. Partner beim ZATORI AI Manager. Eigener Link. Einer meldet sich über dich an? Siehst du sofort. Und verdienst jeden Monat mit, solange er bleibt. Kein Verkaufen. Kein Klinkenputzen. Kein Typ vom Strukturvertrieb, der dir einen Kurs andrehen will. Empfehlen tust du eh. Ab heute auf Rechnung. Gratis-Werbung ist was für Leute mit zu viel Geld. Warteliste: Link in Bio.",
@@ -619,7 +619,11 @@
       "cta_im_video": "Link in Bio (Warteliste)",
       "nicht_vor": null,
       "nur_am": null,
-      "gepostet": null
+      "gepostet": {
+        "datum": "2027-01-02",
+        "platz": "abend",
+        "permalink": "https://www.instagram.com/reel/Dhs2XWmtSfw/"
+      }
     },
     {
       "id": "w1-blase",
